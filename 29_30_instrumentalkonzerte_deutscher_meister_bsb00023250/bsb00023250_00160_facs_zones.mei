@@ -71,22 +71,19 @@
                         <keySig xml:id="z1rt9kok" sig="1f" />
                         <meterSig xml:id="ajhks3f" count="4" unit="4" />
                      </staffDef>
-                     <staffDef xml:id="P5" n="5" lines="5" ppq="4">
-                        <label xml:id="t1mchd0v">System 5</label>
-                        <labelAbbr xml:id="v24ii7h">Prt5</labelAbbr>
-                        <instrDef xml:id="x1se4bd6" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="gfv73cm" shape="G" line="2" />
-                        <keySig xml:id="hhqwb7v" sig="1f" />
-                        <meterSig xml:id="i10jmxsc" count="4" unit="4" />
-                     </staffDef>
-                     <staffDef xml:id="P6" n="6" lines="5" ppq="4">
-                        <label xml:id="du59tjk">System 6</label>
-                        <labelAbbr xml:id="f1oyhscf">Prt6</labelAbbr>
-                        <instrDef xml:id="h1pm1ddx" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="q1dnlpo8" shape="G" line="2" />
-                        <keySig xml:id="rx5o1hh" sig="1f" />
-                        <meterSig xml:id="s8mupu4" count="4" unit="4" />
-                     </staffDef>
+                     <staffGrp xml:id="jhdfzer" bar.thru="true">
+                        <grpSym xml:id="djfjer4" symbol="brace"/>
+                        <staffDef xml:id="P5" n="5" lines="5" ppq="4">
+                           <instrDef xml:id="x1se4bd6" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="gfv73cm" shape="G" line="2" />
+                           <keySig xml:id="hhqwb7v" sig="1f" />
+                        </staffDef>
+                        <staffDef xml:id="P6" n="6" lines="5" ppq="4">
+                           <instrDef xml:id="h1pm1ddx" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="q1dnlpo8" shape="G" line="2" />
+                           <keySig xml:id="rx5o1hh" sig="1f" />
+                        </staffDef>
+                     </staffGrp>
                      <staffDef xml:id="P7" n="7" lines="5" ppq="4">
                         <label xml:id="j1an36ke">System 7</label>
                         <labelAbbr xml:id="lz0mai3">Prt7</labelAbbr>
