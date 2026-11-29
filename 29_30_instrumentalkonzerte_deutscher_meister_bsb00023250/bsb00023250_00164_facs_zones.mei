@@ -18,7 +18,7 @@
                <name xml:id="ns2dz7x">Verovio</name>
                <p xml:id="p1821pa">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="apv7ggp2" startdate="2026-11-29T17:05:32" version="1.4.2" enddate="2026-11-29T17:47:04">
+            <application xml:id="apv7ggp2" startdate="2026-11-29T17:05:32" version="1.4.2" enddate="2026-11-29T18:39:17">
                <name xml:id="n7pcdgi1">mei-friend</name>
                <p xml:id="peofuc31">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1210,17 +1210,16 @@
                                  <accid xml:id="uzw2acl" accid="s" />
                               </note>
                            </chord>
-                           <note xml:id="vh3g0xf" dur.ppq="4" dur="8" oct="4" pname="e" stem.dir="up" />
-                           <note xml:id="wlll6sw" dur.ppq="4" dur="8" oct="4" pname="f" stem.dir="up" />
-                           <space xml:id="x2yta1v" dur.ppq="32" dur="1" />
-                        </layer>
-                        <layer xml:id="y3m4pi7" n="2">
-                           <space xml:id="b1f1ks0m" dur.ppq="8" dur="4" />
                            <note xml:id="z1gzrxfn" dur.ppq="8" dur="4" oct="4" pname="a" stem.dir="up" />
-                           <note xml:id="culnm3o" dur.ppq="8" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <chord xml:id="rnwtmggt" dur.ppq="8" dur="4" stem.dir="up">
+                              <note xml:id="pje4gftp" oct="4" pname="c"/>
+                              <note xml:id="s13x5igyf" oct="4" pname="e" />
+                              <note xml:id="tyxizphg" oct="4" pname="a"/>
+                           </chord>
                            <chord xml:id="eseogrp" dur.ppq="8" dur="4" stem.dir="up">
                               <note xml:id="d3d569k" oct="4" pname="e" />
-                              <note xml:id="f18c3quh" oct="4" pname="g" accid.ges="s" />
+                              <note xml:id="f18c3quh" oct="4" pname="g"/>
+                              <note xml:id="jdfh7eren" oct="3" pname="b"/>
                            </chord>
                            <chord xml:id="ifs1hun" dur.ppq="8" dur="4" stem.dir="up">
                               <note xml:id="h1082hwr" oct="3" pname="a" />
@@ -1233,9 +1232,18 @@
                               <note xml:id="orwum8n" oct="4" pname="a" />
                            </chord>
                         </layer>
+                        <layer xml:id="udfhz43" n="2">
+                           <space xml:id="zdfhge4" dur="4"/>
+                           <beam xml:id="bqhrtwo1">
+                              <note xml:id="jdfjher" dur="8" oct="4" pname="e" stem.dir="up"/>
+                              <note xml:id="npnntc5" dur="8" oct="4" pname="f" stem.dir="up"/>
+                           </beam>
+                           <space xml:id="udfzh44" dur="1"/>
+                        </layer>
                         <layer xml:id="p1l4rsrv" n="3">
                            <space xml:id="rsqndon" dur.ppq="8" dur="4" />
                            <note xml:id="q17jbjek" dur.ppq="8" dur="4" oct="4" pname="c" stem.dir="down" />
+                           <space xml:id="jdhfzerger" dur="1"/>
                         </layer>
                      </staff>
                      <staff xml:id="nny19dk" n="9">
@@ -1253,7 +1261,6 @@
                      </staff>
                      <slur xml:id="n1bssnmb" startid="#mxgfs7o" endid="#p1q61m0f" />
                      <trill xml:id="oyqhuz6" staff="4" startid="#mxgfs7o" />
-                     <tie xml:id="a1vakep9" startid="#z1gzrxfn" endid="#culnm3o" />
                   </measure>
                   <measure xml:id="a68wte1" right="rptend" metcon="false" n="8" facs="#zone_aca3f347d20642489a">
                      <staff xml:id="j1sj5i2c" n="1">
