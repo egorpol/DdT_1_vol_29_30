@@ -18,7 +18,7 @@
                <name xml:id="ns2dz7x">Verovio</name>
                <p xml:id="p1821pa">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="apv7ggp2" startdate="2026-11-29T17:05:32" version="1.4.2" enddate="2026-11-29T17:39:55">
+            <application xml:id="apv7ggp2" startdate="2026-11-29T17:05:32" version="1.4.2" enddate="2026-11-29T17:44:19">
                <name xml:id="n7pcdgi1">mei-friend</name>
                <p xml:id="peofuc31">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -930,7 +930,7 @@
                            </beam>
                            <beam xml:id="wmgvck0">
                               <note xml:id="x5cnaym" dur.ppq="2" dur="16" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="azt4c51" breaksec="1" dur.ppq="2" dur="16" oct="5" pname="g" stem.dir="down">
+                              <note xml:id="azt4c51" dur.ppq="2" dur="16" oct="5" pname="g" stem.dir="down">
                                  <accid xml:id="blun9ky" accid="s" />
                               </note>
                               <note xml:id="c1h9ezcw" dur.ppq="4" dur="8" oct="5" pname="a" stem.dir="down" />
@@ -962,7 +962,7 @@
                            </beam>
                            <beam xml:id="i4vbk6l">
                               <note xml:id="jbm7nng" dur.ppq="2" dur="16" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="l5d5gaf" breaksec="1" dur.ppq="2" dur="16" oct="5" pname="g" stem.dir="down" />
+                              <note xml:id="l5d5gaf" dur.ppq="2" dur="16" oct="5" pname="g" accid="s" stem.dir="down" />
                               <note xml:id="m1syx34e" dur.ppq="4" dur="8" oct="5" pname="a" stem.dir="down" />
                            </beam>
                            <beam xml:id="ndu2c8k">
@@ -973,13 +973,16 @@
                      </staff>
                      <staff xml:id="krc60o6" n="3">
                         <layer xml:id="l1u4kao3" n="1">
-                           <mSpace xml:id="n1r9cd" />
+                           <mRest xml:id="n1r9cd" />
                         </layer>
                      </staff>
                      <staff xml:id="pu1zfkm" n="4">
                         <layer xml:id="r1dgg7n9" n="1">
                            <note xml:id="s28iryr" dur.ppq="8" dur="4" oct="4" pname="a" stem.dir="up" />
-                           <note xml:id="tavzrbh" dur.ppq="8" dur="4" oct="5" pname="c" stem.dir="up" />
+                           <beam xml:id="bpcxidb1">
+                              <note xml:id="tavzrbh" dur.ppq="8" dur="8" oct="5" pname="c" stem.dir="up"/>
+                              <note xml:id="n7mshuk2" dur="8" oct="4" pname="a" stem.dir="up"/>
+                           </beam>
                            <beam xml:id="u4lru4k">
                               <note xml:id="v1fjvibx" dur.ppq="4" dur="8" oct="4" pname="b" stem.dir="up">
                                  <accid xml:id="wg4o7gg" accid="n" />
@@ -988,10 +991,13 @@
                                  <accid xml:id="z75m666" accid="s" />
                               </note>
                            </beam>
-                           <note xml:id="a1xjw827" dur.ppq="8" dur="4" oct="5" pname="a" stem.dir="down" />
+                           <beam xml:id="bersa2y1">
+                              <note xml:id="a1xjw827" dur.ppq="8" dur="8" oct="4" pname="a" stem.dir="down"/>
+                              <note xml:id="n8bqkq31" dur="8" oct="5" pname="a" stem.dir="down"/>
+                           </beam>
                            <beam xml:id="b1k65sut">
                               <note xml:id="cg4zrft" dur.ppq="2" dur="16" oct="5" pname="a" stem.dir="down" />
-                              <note xml:id="ejo0pzh" breaksec="1" dur.ppq="2" dur="16" oct="5" pname="g" stem.dir="down" />
+                              <note xml:id="ejo0pzh" dur.ppq="2" dur="16" oct="5" pname="g" accid="s" stem.dir="down" />
                               <note xml:id="g1bohsd2" dur.ppq="4" dur="8" oct="5" pname="a" stem.dir="down" />
                            </beam>
                            <beam xml:id="h109bvyn">
@@ -1001,7 +1007,7 @@
                         </layer>
                      </staff>
                      <staff xml:id="q10lefyg" n="5">
-                        <layer xml:id="k1kwut9z" n="5">
+                        <layer xml:id="k1kwut9z" n="1">
                            <note xml:id="l13mojhv" dur.ppq="8" dur="4" oct="4" pname="e" stem.dir="up" />
                            <note xml:id="m1x6zfde" dur.ppq="8" dur="4" oct="4" pname="e" stem.dir="up" />
                            <rest xml:id="n1virlse" dur.ppq="8" dur="4" />
@@ -1067,7 +1073,7 @@
                         </layer>
                      </staff>
                      <staff xml:id="v85o9is" n="9">
-                        <layer xml:id="w1kpjxmw" n="5">
+                        <layer xml:id="w1kpjxmw" n="1">
                            <note xml:id="x1e88itc" dur.ppq="8" dur="4" oct="3" pname="f" stem.dir="down" />
                            <note xml:id="yxuf4bt" dur.ppq="8" dur="4" oct="3" pname="f" stem.dir="down" />
                            <rest xml:id="zax07yn" dur.ppq="8" dur="4" />
@@ -1078,14 +1084,16 @@
                      </staff>
                      <slur xml:id="l791z6e" startid="#k155repm" endid="#m1koozyf" />
                      <slur xml:id="q1haev2a" startid="#o15q7m9r" endid="#r11dobtq" />
-                     <tie xml:id="ytnt9cd" startid="#x5cnaym" endid="#c1h9ezcw" />
                      <trill xml:id="zapwe05" staff="1" startid="#x5cnaym" />
                      <slur xml:id="x1goymh7" startid="#w1m4z46z" endid="#yot3kfg" />
                      <slur xml:id="cl9tkdx" startid="#aklkc8k" endid="#d1majm73" />
-                     <tie xml:id="kpykb0q" startid="#jbm7nng" endid="#m1syx34e" />
                      <slur xml:id="xrl4hfd" startid="#v1fjvibx" endid="#y1198iqs" />
-                     <tie xml:id="d5f8bnl" startid="#cg4zrft" endid="#g1bohsd2" />
-                     <slur xml:id="f1it1q2x" startid="#ejo0pzh" endid="#j10prbny" />
+                     <slur xml:id="s6msq201" endid="#azt4c51" staff="1" startid="#x5cnaym"/>
+                     <slur xml:id="sit6rcl2" endid="#l5d5gaf" staff="2" startid="#jbm7nng"/>
+                     <slur xml:id="s1kdt9e" endid="#ejo0pzh" staff="4" startid="#cg4zrft"/>
+                     <slur xml:id="s49p7lo1" endid="#n7mshuk2" staff="4" startid="#tavzrbh"/>
+                     <trill xml:id="t8l6sbj2" staff="4" startid="#cg4zrft"/>
+                     <trill xml:id="t8refar1" staff="2" startid="#jbm7nng"/>
                   </measure>
                   <measure xml:id="g5ivcbq" metcon="false" n="7" facs="#zone_4538058749af433b83">
                      <staff xml:id="p1s8quyf" n="1">
