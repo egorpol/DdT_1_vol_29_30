@@ -143,22 +143,19 @@
                            <meterSig xml:id="v12pb8tp" count="4" unit="4" />
                         </staffDef>
                      </staffGrp>
-                     <staffDef xml:id="P9" n="14" lines="5" ppq="4">
-                        <label xml:id="f1rqbg3h">System 14</label>
-                        <labelAbbr xml:id="hgls48a">Prt14</labelAbbr>
-                        <instrDef xml:id="j1sql07w" midi.channel="10" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="syc5vnw" shape="G" line="2" />
-                        <keySig xml:id="t106ug3o" sig="0" />
-                        <meterSig xml:id="uxisvjh" count="4" unit="4" />
-                     </staffDef>
-                     <staffDef xml:id="P10" n="15" lines="5" ppq="4">
-                        <label xml:id="k169b0gb">System 15</label>
-                        <labelAbbr xml:id="menhpae">Prt15</labelAbbr>
-                        <instrDef xml:id="o1t9b0u2" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="xdrzq3d" shape="F" line="4" />
-                        <keySig xml:id="y11sfue2" sig="1f" />
-                        <meterSig xml:id="zuidwch" count="4" unit="4" />
-                     </staffDef>
+                     <staffGrp xml:id="jdfhztrfer" bar.thru="true">
+                        <grpSym xml:id="hdfgt534" symbol="brace"/>
+                        <staffDef xml:id="P9" n="14" lines="5" ppq="4">
+                           <instrDef xml:id="j1sql07w" midi.channel="10" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="syc5vnw" shape="G" line="2" />
+                           <keySig xml:id="t106ug3o" sig="1f" />
+                        </staffDef>
+                        <staffDef xml:id="P10" n="15" lines="5" ppq="4">
+                           <instrDef xml:id="o1t9b0u2" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="xdrzq3d" shape="F" line="4" />
+                           <keySig xml:id="y11sfue2" sig="1f" />
+                        </staffDef>
+                     </staffGrp>
                   </staffGrp>
                </scoreDef>
                <section xml:id="my79miw">
