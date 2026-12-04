@@ -18,7 +18,7 @@
                <name xml:id="n1bn2sx2">Verovio</name>
                <p xml:id="pqp3fxq">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="ao12ouo1" startdate="2026-12-01T17:45:57" version="1.4.2" enddate="2026-12-03T15:59:37">
+            <application xml:id="ao12ouo1" startdate="2026-12-01T17:45:57" version="1.4.2" enddate="2026-12-04T11:54:37">
                <name xml:id="n4dbimg">mei-friend</name>
                <p xml:id="pk9lvge1">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1558,8 +1558,10 @@
                      </staff>
                      <staff xml:id="ojz3ab3" n="2">
                         <layer xml:id="ymnej6" n="5">
-                           <note xml:id="zq0kbug" dur.ppq="16" dur="4" oct="4" pname="e" stem.dir="up" />
-                           <note xml:id="a1gb27lv" dur.ppq="16" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <beam xml:id="bvdp3od1">
+                              <note xml:id="zq0kbug" grace="acc" dur="16" dur.ppq="16" oct="4" pname="e" stem.dir="up"/>
+                              <note xml:id="a1gb27lv" grace="acc" dur="16" dur.ppq="16" oct="4" pname="g" stem.dir="up"/>
+                           </beam>
                            <beam xml:id="b1hq3pkb">
                               <note xml:id="c1iaq6px" dur.ppq="8" dur="8" oct="4" pname="f" stem.dir="up" />
                               <note xml:id="e41w2cy" dur.ppq="8" dur="8" oct="4" pname="e" stem.dir="up" />
@@ -1574,7 +1576,6 @@
                               <note xml:id="k7pvvsm" dur.ppq="8" dur="8" oct="4" pname="c" stem.dir="down" />
                            </beam>
                            <rest xml:id="l1fjpztj" dur.ppq="16" dur="4" />
-                           <space xml:id="mmivxkd" dur.ppq="32" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="t6eeqnp" n="4">
@@ -1582,7 +1583,6 @@
                            <rest xml:id="vvtsc2p" dur.ppq="16" dur="4" />
                            <note xml:id="y18a2fe2" dur.ppq="8" dur="8" oct="3" pname="c" stem.dir="up" />
                            <rest xml:id="z1lbayem" dur.ppq="8" dur="8" />
-                           <space xml:id="a1npo041" dur.ppq="32" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="c1kndhkx" n="5">
@@ -1606,7 +1606,6 @@
                               <note xml:id="svswprv" oct="3" pname="a" />
                               <note xml:id="u15185w8" oct="4" pname="f" />
                            </chord>
-                           <space xml:id="vkim6p9" dur.ppq="32" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="d6hq18e" n="7">
@@ -1618,7 +1617,6 @@
                               <note xml:id="ketu4fw" oct="4" pname="e" />
                            </chord>
                            <rest xml:id="l1hs7vgy" dur.ppq="8" dur="8" />
-                           <space xml:id="m18d5nq0" dur.ppq="32" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="e1fg6kkv" n="8">
@@ -1626,7 +1624,6 @@
                            <rest xml:id="o13l5oza" dur.ppq="16" dur="4" />
                            <note xml:id="p135q4ut" dur.ppq="8" dur="8" oct="3" pname="c" stem.dir="up" />
                            <rest xml:id="sr96h7q" dur.ppq="8" dur="8" />
-                           <space xml:id="t18v371i" dur.ppq="32" dur="2" />
                         </layer>
                      </staff>
                      <slur xml:id="u1m69pwk" startid="#t1t20dn1" endid="#v1eqyuqq" />
@@ -1634,7 +1631,7 @@
                      <slur xml:id="j12bl24d" startid="#ie0r88u" endid="#k7pvvsm" />
                      <dynam xml:id="w8vzfej" place="below" staff="4" tstamp="2" val="61" vgrp="793">p</dynam>
                      <dynam xml:id="o1r4r658" place="above" staff="6" tstamp="2" val="61" vgrp="704">p</dynam>
-                     <dynam xml:id="q5sdyfr" place="below" staff="8" tstamp="2.5" val="61" vgrp="793">p</dynam>
+                     <dynam xml:id="dt44din2" staff="8" startid="#p135q4ut">p</dynam>
                   </measure>
                   <measure xml:id="gwntqgi" n="17" facs="#zone_1b95ce3459fc4eb485">
                      <staff xml:id="pntu3qk" n="1">
