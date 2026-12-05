@@ -39,126 +39,95 @@
             <score xml:id="n3mkpt3">
                <scoreDef xml:id="o77hwu0">
                   <staffGrp xml:id="r1odxr8t">
-                     <staffGrp xml:id="P1" bar.thru="true">
-                        <grpSym xml:id="s1966i1p" symbol="brace" />
-                        <label xml:id="s13wj6p8">System 1</label>
-                        <labelAbbr xml:id="u1sf0g14">Prt1</labelAbbr>
-                        <instrDef xml:id="wr352fg" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                        <staffDef xml:id="y1duksd9" n="1" lines="5" ppq="2">
-                           <clef xml:id="f1vpcldw" shape="G" line="2" />
-                           <keySig xml:id="g12qyo06" sig="0" />
-                           <meterSig xml:id="h1eaxrmg" count="4" unit="4" />
+                     <staffGrp xml:id="ikjwew" bar.thru="true">
+                        <grpSym xml:id="nhdfher" symbol="bracket"/>
+                        <staffGrp xml:id="P1" bar.thru="true">
+                           <grpSym xml:id="s1966i1p" symbol="brace" />
+                           <instrDef xml:id="wr352fg" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
+                           <staffDef xml:id="y1duksd9" n="1" lines="5" ppq="2">
+                              <clef xml:id="f1vpcldw" shape="G" line="2" />
+                              <keySig xml:id="g12qyo06" sig="1f" />
+                           </staffDef>
+                           <staffDef xml:id="i1lefsni" n="2" lines="5" ppq="2">
+                              <clef xml:id="pyofleg" shape="G" line="2" />
+                              <keySig xml:id="qhzwdsb" sig="1f" />
+                           </staffDef>
+                        </staffGrp>
+                        <staffDef xml:id="P2" n="3" lines="5" ppq="2">
+                           <instrDef xml:id="spi0le0" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="brq7rvt" shape="G" line="2" />
+                           <keySig xml:id="c19vmbm8" sig="1f" />
                         </staffDef>
-                        <staffDef xml:id="i1lefsni" n="2" lines="5" ppq="2">
-                           <clef xml:id="pyofleg" shape="G" line="2" />
-                           <keySig xml:id="qhzwdsb" sig="0" />
-                           <meterSig xml:id="rcyhzqt" count="4" unit="4" />
+                        <staffDef xml:id="P3" n="4" lines="5" ppq="2">
+                           <instrDef xml:id="jv7ctpe" midi.channel="1" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="sugb2lx" shape="G" line="2" />
+                           <keySig xml:id="tp47epj" sig="1f" />
                         </staffDef>
-                     </staffGrp>
-                     <staffDef xml:id="P2" n="3" lines="5" ppq="2">
-                        <label xml:id="oyhevx4">System 3</label>
-                        <labelAbbr xml:id="q50vr3m">Prt3</labelAbbr>
-                        <instrDef xml:id="spi0le0" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="brq7rvt" shape="G" line="2" />
-                        <keySig xml:id="c19vmbm8" sig="1f" />
-                        <meterSig xml:id="dsrj0ci" count="4" unit="4" />
-                     </staffDef>
-                     <staffDef xml:id="P3" n="4" lines="5" ppq="2">
-                        <label xml:id="fmz5j1h">System 4</label>
-                        <labelAbbr xml:id="h1bkklae">Prt4</labelAbbr>
-                        <instrDef xml:id="jv7ctpe" midi.channel="1" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="sugb2lx" shape="G" line="2" />
-                        <keySig xml:id="tp47epj" sig="1f" />
-                        <meterSig xml:id="u556b98" count="4" unit="4" />
-                     </staffDef>
-                     <staffGrp xml:id="P4" bar.thru="true">
-                        <grpSym xml:id="t1apaez7" symbol="brace" />
-                        <label xml:id="tdanb89">System 5</label>
-                        <labelAbbr xml:id="vcv8lv1">Prt5</labelAbbr>
-                        <instrDef xml:id="x1qxgky9" midi.channel="2" midi.instrnum="0" midi.volume="77%" />
-                        <staffDef xml:id="z10duxwx" n="5" lines="5" ppq="2">
-                           <clef xml:id="g1m46tag" shape="G" line="2" />
-                           <keySig xml:id="hs4ui5f" sig="1f" />
-                           <meterSig xml:id="i1gc9lr2" count="4" unit="4" />
+                        <staffGrp xml:id="P4" bar.thru="true">
+                           <grpSym xml:id="t1apaez7" symbol="brace" />
+                           <instrDef xml:id="x1qxgky9" midi.channel="2" midi.instrnum="0" midi.volume="77%" />
+                           <staffDef xml:id="z10duxwx" n="5" lines="5" ppq="2">
+                              <clef xml:id="g1m46tag" shape="G" line="2" />
+                              <keySig xml:id="hs4ui5f" sig="1f" />
+                           </staffDef>
+                           <staffDef xml:id="jq7qp4v" n="6" lines="5" ppq="2">
+                              <clef xml:id="qt3lgri" shape="G" line="2" />
+                              <keySig xml:id="r1ba6l96" sig="1f" />
+                           </staffDef>
+                        </staffGrp>
+                        <staffDef xml:id="P5" n="7" lines="5" ppq="2">
+                           <instrDef xml:id="lsgslbo" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="uuca7z9" shape="G" line="2" />
+                           <keySig xml:id="vcbbhsf" sig="1f" />
                         </staffDef>
-                        <staffDef xml:id="jq7qp4v" n="6" lines="5" ppq="2">
-                           <clef xml:id="qt3lgri" shape="G" line="2" />
-                           <keySig xml:id="r1ba6l96" sig="1f" />
-                           <meterSig xml:id="s19ihnkc" count="4" unit="4" />
+                        <staffGrp xml:id="P6" bar.thru="true">
+                           <grpSym xml:id="k1gc7890" symbol="brace" />
+                           <instrDef xml:id="o136x1qt" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
+                           <staffDef xml:id="q1q949ns" n="8" lines="5" ppq="2">
+                              <clef xml:id="xdzld9a" shape="G" line="2" />
+                              <keySig xml:id="y1aep090" sig="1f" />
+                           </staffDef>
+                           <staffDef xml:id="a130jds0" n="9" lines="5" ppq="2">
+                              <clef xml:id="hx5h0vp" shape="G" line="2" />
+                              <keySig xml:id="i1kwb96h" sig="1f" />
+                           </staffDef>
+                        </staffGrp>
+                        <staffDef xml:id="P7" n="10" lines="5" ppq="2">
+                           <instrDef xml:id="s14q4rl8" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="bt6y41v" shape="C" line="3" />
+                           <keySig xml:id="c17a0ytz" sig="1f" />
                         </staffDef>
-                     </staffGrp>
-                     <staffDef xml:id="P5" n="7" lines="5" ppq="2">
-                        <label xml:id="hy5tkvp">System 7</label>
-                        <labelAbbr xml:id="j4gir9r">Prt7</labelAbbr>
-                        <instrDef xml:id="lsgslbo" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="uuca7z9" shape="G" line="2" />
-                        <keySig xml:id="vcbbhsf" sig="1f" />
-                        <meterSig xml:id="wzexm4a" count="4" unit="4" />
-                     </staffDef>
-                     <staffGrp xml:id="P6" bar.thru="true">
-                        <grpSym xml:id="k1gc7890" symbol="brace" />
-                        <label xml:id="k103bq2i">System 8</label>
-                        <labelAbbr xml:id="m176mp6g">Prt8</labelAbbr>
-                        <instrDef xml:id="o136x1qt" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
-                        <staffDef xml:id="q1q949ns" n="8" lines="5" ppq="2">
-                           <clef xml:id="xdzld9a" shape="G" line="2" />
-                           <keySig xml:id="y1aep090" sig="1f" />
-                           <meterSig xml:id="z8p5176" count="4" unit="4" />
-                        </staffDef>
-                        <staffDef xml:id="a130jds0" n="9" lines="5" ppq="2">
-                           <clef xml:id="hx5h0vp" shape="G" line="2" />
-                           <keySig xml:id="i1kwb96h" sig="1f" />
-                           <meterSig xml:id="j1f92wha" count="4" unit="4" />
+                        <staffDef xml:id="P8" n="11" lines="5" ppq="2">
+                           <instrDef xml:id="p24xei" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="y5wjgm3" shape="F" line="4" />
+                           <keySig xml:id="z1k49fbf" sig="1f" />
                         </staffDef>
                      </staffGrp>
-                     <staffDef xml:id="P7" n="10" lines="5" ppq="2">
-                        <label xml:id="o14gbd3j">System 10</label>
-                        <labelAbbr xml:id="qjr7fvd">Prt10</labelAbbr>
-                        <instrDef xml:id="s14q4rl8" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="bt6y41v" shape="C" line="3" />
-                        <keySig xml:id="c17a0ytz" sig="1f" />
-                        <meterSig xml:id="d17gm2tz" count="4" unit="4" />
-                     </staffDef>
-                     <staffDef xml:id="P8" n="11" lines="5" ppq="2">
-                        <label xml:id="l1ckad3">System 11</label>
-                        <labelAbbr xml:id="n1ltmyln">Prt11</labelAbbr>
-                        <instrDef xml:id="p24xei" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="y5wjgm3" shape="F" line="4" />
-                        <keySig xml:id="z1k49fbf" sig="1f" />
-                        <meterSig xml:id="ay634hk" count="4" unit="4" />
-                     </staffDef>
                      <staffGrp xml:id="P9" bar.thru="true">
                         <grpSym xml:id="m1i5dorn" symbol="brace" />
-                        <label xml:id="m1137m3q">System 12</label>
-                        <labelAbbr xml:id="o1vd59eh">Prt12</labelAbbr>
                         <instrDef xml:id="q1368ia" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
                         <staffDef xml:id="s1hpdcn4" n="12" lines="5" ppq="2">
                            <clef xml:id="z15q4aum" shape="G" line="2" />
                            <keySig xml:id="ahqqlqx" sig="1f" />
-                           <meterSig xml:id="b1nfa9v1" count="4" unit="4" />
                         </staffDef>
                         <staffDef xml:id="czy2bap" n="13" lines="5" ppq="2">
                            <clef xml:id="j1oaocct" shape="F" line="4" />
                            <keySig xml:id="k10zvslf" sig="1f" />
-                           <meterSig xml:id="l1yvxd5z" count="4" unit="4" />
                         </staffDef>
                      </staffGrp>
-                     <staffDef xml:id="P10" n="14" lines="5" ppq="2">
-                        <label xml:id="z2jgh4c">System 14</label>
-                        <labelAbbr xml:id="b119hobm">Prt14</labelAbbr>
-                        <instrDef xml:id="d529jnq" midi.channel="15" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="m1aj3q9o" shape="G" line="2" />
-                        <keySig xml:id="n1aftxoo" sig="1f" />
-                        <meterSig xml:id="o1k5ds85" count="4" unit="4" />
-                     </staffDef>
-                     <staffDef xml:id="P11" n="15" lines="5" ppq="2">
-                        <label xml:id="i7pjq8">System 15</label>
-                        <labelAbbr xml:id="k1ugkh5o">Prt15</labelAbbr>
-                        <instrDef xml:id="m1lhzfu7" midi.channel="6" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="v1u5rz6f" shape="F" line="4" />
-                        <keySig xml:id="w12ce30z" sig="1f" />
-                        <meterSig xml:id="x1ig16tm" count="4" unit="4" />
-                     </staffDef>
+                     <staffGrp xml:id="ikjwe" bar.thru="true">
+                        <grpSym xml:id="okiwew" symbol="brace"/>
+                        <staffDef xml:id="P10" n="14" lines="5" ppq="2">
+                           <instrDef xml:id="d529jnq" midi.channel="15" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="m1aj3q9o" shape="G" line="2" />
+                           <keySig xml:id="n1aftxoo" sig="1f" />
+                        </staffDef>
+                        <staffDef xml:id="P11" n="15" lines="5" ppq="2">
+                           <instrDef xml:id="m1lhzfu7" midi.channel="6" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="v1u5rz6f" shape="F" line="4" />
+                           <keySig xml:id="w12ce30z" sig="1f" />
+                        </staffDef>
+                     </staffGrp>
                   </staffGrp>
                </scoreDef>
                <section xml:id="psnlhsi">
