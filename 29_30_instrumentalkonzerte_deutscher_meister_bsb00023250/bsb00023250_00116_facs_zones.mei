@@ -18,7 +18,7 @@
                <name xml:id="nw4lbm6">Verovio</name>
                <p xml:id="pv6c2tq">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="afhmoi3" startdate="2026-11-04T15:43:12" version="1.4.2" enddate="2026-12-08T10:18:47">
+            <application xml:id="afhmoi3" startdate="2026-11-04T15:43:12" version="1.4.2" enddate="2026-12-08T10:31:54">
                <name xml:id="nwfu488">mei-friend</name>
                <p xml:id="pmbw2bl2">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1285,37 +1285,35 @@
                   <measure xml:id="ivzb2c4" n="13" facs="#zone_08eb96aedc93416dac">
                      <staff xml:id="r1gwhgs5" n="1">
                         <layer xml:id="szt652i" n="1">
-                           <mSpace xml:id="u5jazev" />
+                           <mRest xml:id="u5jazev" />
                         </layer>
                      </staff>
                      <staff xml:id="hdk3jv7" n="2">
                         <layer xml:id="j23px71" n="1">
-                           <mSpace xml:id="lx4xshv" />
+                           <mRest xml:id="lx4xshv" />
                         </layer>
                      </staff>
                      <staff xml:id="iwsrdss" n="3">
                         <layer xml:id="mjierju" n="5">
-                           <mSpace xml:id="oaxrq0d" />
+                           <mRest xml:id="oaxrq0d" />
                         </layer>
                      </staff>
                      <staff xml:id="q179bo8e" n="4">
                         <layer xml:id="r1y64njm" n="1">
-                           <mSpace xml:id="twd3rly" />
+                           <mRest xml:id="twd3rly" />
                         </layer>
                      </staff>
                      <staff xml:id="z9zi8mr" n="5">
-                        <layer xml:id="a1fq0qt" n="1">
-                           <mSpace xml:id="c1p35yek" />
+                        <layer xml:id="q1jur1e1" n="1">
+                           <note xml:id="r1cc9i94" dur="4" dur.ppq="16" oct="4" pname="a" stem.dir="up"/>
+                           <space xml:id="lkjlks546" dur="4" />
+                        </layer>
+                        <layer xml:id="kljwle3" n="2" >
+                           <note xml:id="t1jj998y" dur="4" dur.ppq="16" oct="4" pname="f" stem.dir="down"/>
+                           <note xml:id="nuaeel51" dur="4" oct="4" pname="g" stem.dir="up"/>
                         </layer>
                      </staff>
                      <staff xml:id="p188bpxm" n="6">
-                        <layer xml:id="q1jur1e1" n="1">
-                           <note xml:id="r1cc9i94" dur.ppq="16" dur="4" oct="4" pname="f" stem.dir="down" />
-                           <note xml:id="t1jj998y" dur.ppq="16" dur="4" oct="4" pname="g" stem.dir="up" />
-                           <space xml:id="u17c4hj2" dur.ppq="32" dur="2" />
-                        </layer>
-                     </staff>
-                     <staff xml:id="e14578vf" n="7">
                         <layer xml:id="g3idngc" n="1">
                            <note xml:id="hsizm5n" dur.ppq="16" dur="4" oct="4" pname="c" stem.dir="down" />
                            <chord xml:id="kurb9cw" dur.ppq="16" dur="4" stem.dir="down">
@@ -1329,13 +1327,18 @@
                            <note xml:id="o1orr7m4" dur.ppq="16" dur="4" oct="3" pname="b" stem.dir="up" accid.ges="f" />
                         </layer>
                      </staff>
-                     <staff xml:id="f1xz7js9" n="8">
-                        <layer xml:id="r1nqm30k" n="5">
-                           <mSpace xml:id="t16swkjb" />
+                     <staff xml:id="e14578vf" n="7">
+                        <layer xml:id="lkjlktjert" n="1">
+                           <mRest xml:id="q1k2r1a4" />
                         </layer>
                      </staff>
-                     <fermata xml:id="s111cy19" staff="6" startid="#r1cc9i94" form="norm" place="above" />
-                     <fermata xml:id="i7yxer" staff="7" startid="#hsizm5n" form="inv" place="below" />
+                     <staff xml:id="f1xz7js9" n="8">
+                        <layer xml:id="r1nqm30k" n="5">
+                           <mRest xml:id="t16swkjb" />
+                        </layer>
+                     </staff>
+                     <fermata xml:id="f5vb72g1" staff="5" startid="#r1cc9i94"/>
+                     <mordent xml:id="mq9v7wc1" form="upper" staff="5" startid="#nuaeel51"/>
                   </measure>
                   <measure xml:id="v1ugidxd" n="14" facs="#zone_67725d77c74a41c8a4">
                      <staff xml:id="e5sdqte" n="1">
