@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-09T17:20:36">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-09T17:22:50">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -171,7 +171,7 @@
                      </staff>
                      <staff xml:id="b1vbfm2w" n="5">
                         <layer xml:id="c18cpfln" n="1">
-                           <mSpace xml:id="e1pstgjk" />
+                           <mRest xml:id="e1pstgjk" />
                         </layer>
                      </staff>
                      <staff xml:id="x17uug12" n="6">
@@ -186,7 +186,11 @@
                      <staff xml:id="sgrwg9w" n="7">
                         <layer xml:id="u10ojkbg" n="1">
                            <beam xml:id="v1jreud4">
-                              <note xml:id="w1g5mrm2" dur.ppq="4" dur="8" oct="5" pname="d" stem.dir="up" />
+                              <chord xml:id="cqv2yem1" dur="8" stem.dir="up">
+                                 <note xml:id="w1g5mrm2" dur.ppq="4" oct="4" pname="f"/>
+                                 <note xml:id="nx5j7jc" oct="5" pname="d"/>
+                                 <note xml:id="nylg9m2" oct="4" pname="a"/>
+                              </chord>
                               <note xml:id="x1orv288" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="up" />
                            </beam>
                            <rest xml:id="y1qwnfla" dur.ppq="8" dur="4" />
@@ -203,6 +207,7 @@
                      </staff>
                      <tempo xml:id="taynd74" staff="1" startid="#dpyv9kj">Allegro assai.</tempo>
                      <tempo xml:id="twcki6d1" staff="7" startid="#w1g5mrm2">Allegro assai.</tempo>
+                     <dynam xml:id="duw5e4d1" staff="7" startid="#w1g5mrm2">f</dynam>
                   </measure>
                   <measure xml:id="giy954s" n="2" facs="#zone_8637b0ff56834e4198">
                      <staff xml:id="pu5845w" n="1">
