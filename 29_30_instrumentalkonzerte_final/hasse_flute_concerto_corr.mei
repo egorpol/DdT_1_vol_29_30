@@ -114,6 +114,11 @@
       <revisionDesc>
          <change isodate="2026-12-10" resp="#resp.camat #resp.polyakov">
             <changeDesc>
+               <p>Measure-by-measure visual collation of all 421 measures (pp. 33-61, BSB images 00063-00091) against the DdT 1907 facsimile: updated 15 stroked/slashed figured-bass digits to sharp-suffix notation (4♯ in mm. 12, 13, 125, 126, 171, 248, 254, 395, 398, 400, 407; 7♯ over the D3 pedal in mm. 158, 159; 6♯ in mm. 204, 242); removed spurious stem.mod="1slash" from all 13 slashed grace notes (mm. 157, 173, 174, 180, 182, 184, 267) and normalized all 20 printed unslashed grace notes across the score from grace="unacc" to grace="acc" (grace="unknown" on the m. 173 viola Nachschlag fy4hudi); added six missing cross-page ties dropped during assembly (hasse.m175.st1.tie, hasse.m220.st2.tie, hasse.m220.st6.tie, hasse.m273.st1.tie, hasse.m368.st1.tie, hasse.m368.st2.tie); changed tie fea242b in m. 4, staff 4, to a slur and deleted the stray slur c1awowrg in m. 196, staff 8; and merged beam l1ruojsi into h1ex0dvx in m. 51, staff 1, with breaksec="1" on k1r114zy. Three DdT 1907 print anomalies already resolved rhythmically in MEI (m. 15 chord vsffttj, m. 201 chord k92co53, m. 332 note v68e680) are left unchanged.</p>
+            </changeDesc>
+         </change>
+         <change isodate="2026-12-10" resp="#resp.camat #resp.polyakov">
+            <changeDesc>
                <p>Trimmed the leading space on beam xml:id bdebgfbg (matching bsb00023250_00067_facs_zones.mei) and regenerated @accid.ges from CAMAT written-notation resolution (3,035 kept, 2 added, 30 removed including stale accid.ges="s" on d1ui0cd4 in m. 184; 3,037 after, 0 unresolved). Genuine DdT 1907 print readings inspected during musical-lint triage are left unchanged.</p>
             </changeDesc>
          </change>
@@ -1325,7 +1330,7 @@
                      <slur xml:id="pzp0xum" startid="#n1vucrxy" endid="#selh1d9" />
                      <trill xml:id="qs7j5eu" staff="3" startid="#n1vucrxy" />
                      <dynam xml:id="ufxefx4" place="below" staff="3" tstamp="3" val="61" vgrp="793">p</dynam>
-                     <tie xml:id="fea242b" startid="#dak1zt9" endid="#ij44t2v" />
+                     <slur xml:id="fea242b" startid="#dak1zt9" endid="#ij44t2v" />
                      <trill xml:id="g118qhnf" staff="4" startid="#dak1zt9" />
                      <slur xml:id="n1xrekj4" startid="#lgb5tk4" endid="#pzxzl5k" />
                      <trill xml:id="wsrsqhnf" staff="4" startid="#lgb5tk4" />
@@ -2207,7 +2212,7 @@
                               <note xml:id="g1rdgba4" dur="16" oct="5" pname="f" stem.dir="down" accid.ges="s" />
                               <note xml:id="gdghh14" dur="16" oct="5" pname="d" stem.dir="down" />
                            </beam>
-                           <note xml:id="i1thh7dq" dur="8" oct="5" pname="d" grace="unacc" stem.dir="up" />
+                           <note xml:id="i1thh7dq" dur="8" oct="5" pname="d" grace="acc" stem.dir="up" />
                            <note xml:id="jll9cvw" dur="4" oct="5" pname="e" stem.dir="down" />
                            <note xml:id="kexvv9e" dur="8" oct="5" pname="g" stem.dir="down" />
                         </layer>
@@ -2230,7 +2235,7 @@
                               <note xml:id="i16eqnbb" dur="16" oct="5" pname="d" stem.dir="down" />
                               <note xml:id="j6im6bb" dur="16" oct="4" pname="b" stem.dir="down" />
                            </beam>
-                           <note xml:id="k1ht81nw" dur="8" oct="4" pname="b" grace="unacc" stem.dir="up" />
+                           <note xml:id="k1ht81nw" dur="8" oct="4" pname="b" grace="acc" stem.dir="up" />
                            <note xml:id="lqsux06" dur="4" oct="5" pname="c" stem.dir="down" accid.ges="s" />
                            <note xml:id="nqr1lzi" dur="8" oct="5" pname="c" stem.dir="down" accid.ges="s" />
                         </layer>
@@ -2427,7 +2432,7 @@
                               <note xml:id="c1r4uibr" dur="16" oct="5" pname="f" stem.dir="down" accid.ges="s" />
                               <note xml:id="e1n9pvpc" dur="16" oct="5" pname="d" stem.dir="down" />
                            </beam>
-                           <note xml:id="f6wfknw" dur="8" oct="5" pname="d" grace="unacc" stem.dir="up" />
+                           <note xml:id="f6wfknw" dur="8" oct="5" pname="d" grace="acc" stem.dir="up" />
                            <note xml:id="gsdffr4" dur="4" oct="5" pname="e" stem.dir="down" />
                            <note xml:id="g1qy68l4" dur="8" oct="4" pname="a" stem.dir="up" />
                         </layer>
@@ -2450,7 +2455,7 @@
                               <note xml:id="y5489id" dur="16" oct="5" pname="d" stem.dir="down" />
                               <note xml:id="z1265nna" dur="16" oct="4" pname="b" stem.dir="down" />
                            </beam>
-                           <note xml:id="ay1w88h" dur="8" oct="4" pname="b" grace="unacc" stem.dir="up" />
+                           <note xml:id="ay1w88h" dur="8" oct="4" pname="b" grace="acc" stem.dir="up" />
                            <note xml:id="bqgdcch" dur="4" oct="5" pname="c" stem.dir="down" accid.ges="s" />
                            <note xml:id="d5l12j9" dur="8" oct="4" pname="a" stem.dir="up" />
                         </layer>
@@ -2588,7 +2593,7 @@
                      </harm>
                      <harm xml:id="pg34_fb_6" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                        </fb>
                      </harm>
                      <harm xml:id="pg34_fb_7" staff="5" tstamp="3">
@@ -2760,7 +2765,7 @@
                   <measure xml:id="lfe8s5o" n="13" facs="#zone_1ddc6df417b34bcfa9">
                      <harm xml:id="pg34_fb_8" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                        </fb>
                      </harm>
                      <harm xml:id="pg34_fb_9" staff="5" tstamp="3">
@@ -7659,9 +7664,7 @@
                            <beam xml:id="h1ex0dvx">
                               <note xml:id="i1ap6q8m" dur="8" oct="6" pname="d" stem.dir="down" />
                               <note xml:id="j1jm5v4x" dur="16" oct="6" pname="c" stem.dir="down" accid.ges="s" />
-                              <note xml:id="k1r114zy" dur="16" oct="5" pname="b" stem.dir="down" />
-                           </beam>
-                           <beam xml:id="l1ruojsi">
+                              <note xml:id="k1r114zy" dur="16" oct="5" pname="b" stem.dir="down" breaksec="1" />
                               <note xml:id="ml1iwmm" dur="16" oct="5" pname="a" stem.dir="down" />
                               <note xml:id="np1zzr1" dur="16" oct="5" pname="g" stem.dir="down" />
                               <note xml:id="o1vaujr5" dur="16" oct="5" pname="f" stem.dir="down" accid.ges="s" />
@@ -16832,7 +16835,7 @@
                      </harm>
                      <harm xml:id="pg44_fb_14" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                        </fb>
                      </harm>
                      <harm xml:id="pg44_fb_15" staff="5" tstamp="3">
@@ -16985,7 +16988,7 @@
                      </harm>
                      <harm xml:id="pg44_fb_17" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                        </fb>
                      </harm>
                      <harm xml:id="pg44_fb_18" staff="5" tstamp="3">
@@ -18489,7 +18492,7 @@
                               <note xml:id="w1ifgpk0" dur="16" oct="4" pname="d" stem.dir="up" />
                               <note xml:id="x1l41r38" dur="16" oct="3" pname="b" stem.dir="up" />
                            </beam>
-                           <note xml:id="sdvefghh" dur="8" oct="3" pname="a" grace="unacc" stem.dir="up" />
+                           <note xml:id="sdvefghh" dur="8" oct="3" pname="a" grace="acc" stem.dir="up" />
                            <note xml:id="yeyks5a" dur="4" oct="3" pname="g" stem.dir="up" />
                            <rest xml:id="z1m68b99" dur="4" />
                         </layer>
@@ -18501,7 +18504,7 @@
                               <note xml:id="ipgmv6s" dur="16" oct="4" pname="d" stem.dir="up" />
                               <note xml:id="j7jdh4j" dur="16" oct="3" pname="b" stem.dir="up" />
                            </beam>
-                           <note xml:id="drgbthyd" dur="8" oct="3" pname="a" grace="unacc" stem.dir="up" head.mod="paren" />
+                           <note xml:id="drgbthyd" dur="8" oct="3" pname="a" grace="acc" stem.dir="up" head.mod="paren" />
                            <note xml:id="k1aey67b" dur="4" oct="3" pname="g" stem.dir="up" />
                            <rest xml:id="l1hscmjx" dur="4" />
                         </layer>
@@ -19582,7 +19585,7 @@
                               <note xml:id="h1rvlscx" dur="16" oct="5" pname="d" stem.dir="down" />
                               <note xml:id="i1x2cazf" dur="16" oct="4" pname="b" stem.dir="down" />
                            </beam>
-                           <note xml:id="jk3id6y" dur="8" oct="4" pname="a" grace="unacc" stem.dir="up" />
+                           <note xml:id="jk3id6y" dur="8" oct="4" pname="a" grace="acc" stem.dir="up" />
                            <note xml:id="k11g8016" dur="2" oct="4" pname="g" stem.dir="up" />
                         </layer>
                      </staff>
@@ -20531,7 +20534,7 @@
                               <note xml:id="g1rhjaal" dur="8" oct="5" pname="f" stem.dir="down" accid.ges="s" />
                               <note xml:id="i1av5nwq" dur="8" oct="5" pname="e" stem.dir="down" />
                            </beam>
-                           <note xml:id="jxy9l19" dur="8" oct="5" pname="d" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="jxy9l19" dur="8" oct="5" pname="d" grace="acc" stem.dir="up" />
                            <note xml:id="k893uu1" dur="2" oct="5" pname="c" stem.dir="down">
                               <accid xml:id="lkqoyy1" accid="s" />
                            </note>
@@ -20543,7 +20546,7 @@
                               <note xml:id="u1bsc1r0" dur="8" oct="4" pname="a" stem.dir="down" />
                               <note xml:id="vhkrjvx" dur="8" oct="5" pname="f" stem.dir="down" accid.ges="s" />
                            </beam>
-                           <note xml:id="x1pn23aq" dur="8" oct="5" pname="f" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="s" head.mod="paren" />
+                           <note xml:id="x1pn23aq" dur="8" oct="5" pname="f" grace="acc" stem.dir="up" accid.ges="s" head.mod="paren" />
                            <note xml:id="z1enp2bn" dur="2" oct="5" pname="e" stem.dir="down" />
                         </layer>
                      </staff>
@@ -20638,7 +20641,7 @@
                      </harm>
                      <harm xml:id="pg46_fb_5" staff="5" tstamp="3">
                        <fb>
-                         <f>7</f>
+                         <f>7♯</f>
                          <f>4</f>
                          <f>2</f>
                        </fb>
@@ -20747,7 +20750,7 @@
                      </harm>
                      <harm xml:id="pg46_fb_7" staff="5" tstamp="3">
                        <fb>
-                         <f>7</f>
+                         <f>7♯</f>
                          <f>4</f>
                          <f>2</f>
                        </fb>
@@ -22284,7 +22287,7 @@
                   <measure xml:id="ma6un8z" n="171" facs="#zone_6bf12b07b4e1469192">
                      <harm xml:id="pg47_fb_17" staff="5" tstamp="1">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -22649,7 +22652,7 @@
                               <note xml:id="e1hbt63i" dur="16" oct="4" pname="b" stem.dir="down" />
                               <note xml:id="fp517im" dur="16" oct="5" pname="e" stem.dir="down" />
                            </beam>
-                           <note xml:id="j1nlgfga" dur="8" oct="5" pname="d" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="j1nlgfga" dur="8" oct="5" pname="d" grace="acc" stem.dir="up" />
                            <note xml:id="k1qskhf7" dur="2" oct="5" pname="c" stem.dir="down">
                               <accid xml:id="lo401j8" accid="s" />
                            </note>
@@ -22661,7 +22664,7 @@
                               <note xml:id="q6zjhui" dur="8" oct="4" pname="a" stem.dir="down" />
                               <note xml:id="r1jjsija" dur="8" oct="5" pname="g" stem.dir="down" />
                            </beam>
-                           <note xml:id="s1b730cs" dur="8" oct="5" pname="f" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="s" />
+                           <note xml:id="s1b730cs" dur="8" oct="5" pname="f" grace="acc" stem.dir="up" accid.ges="s" />
                            <note xml:id="v1ok9406" dur="2" oct="5" pname="e" stem.dir="down" />
                         </layer>
                      </staff>
@@ -22672,7 +22675,7 @@
                               <note xml:id="du0l6hu" dur="8" oct="4" pname="b" stem.dir="down" />
                            </beam>
                            <note xml:id="e1yweha5" dur="2" oct="4" pname="a" stem.dir="down" />
-                           <note xml:id="fy4hudi" dur="8" oct="4" pname="g" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="fy4hudi" dur="8" oct="4" pname="g" grace="unknown" stem.dir="up" />
                         </layer>
                      </staff>
                      <staff xml:id="m16wbrh3" n="5">
@@ -22783,7 +22786,7 @@
                               <note xml:id="l1l45vwg" dur="16" oct="4" pname="a" stem.dir="up" />
                               <note xml:id="m3f93n4" dur="16" oct="4" pname="f" stem.dir="up" accid.ges="s" />
                            </beam>
-                           <note xml:id="etgty" dur="8" oct="4" pname="e" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="etgty" dur="8" oct="4" pname="e" grace="acc" stem.dir="up" />
                            <note xml:id="o1ghxygy" dur="2" oct="4" pname="d" stem.dir="up" />
                         </layer>
                      </staff>
@@ -22794,7 +22797,7 @@
                               <note xml:id="tnt1xwt" dur="16" oct="4" pname="a" stem.dir="up" />
                               <note xml:id="u1kxgi16" dur="16" oct="4" pname="f" stem.dir="up" accid.ges="s" />
                            </beam>
-                           <note xml:id="w158g7d0" dur="8" oct="4" pname="e" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="w158g7d0" dur="8" oct="4" pname="e" grace="acc" stem.dir="up" />
                            <note xml:id="yx9o0l" dur="2" oct="4" pname="d" stem.dir="up" />
                         </layer>
                      </staff>
@@ -22939,6 +22942,7 @@
                      <dynam xml:id="g17psx3a" place="below" staff="4" tstamp="1" val="61" vgrp="793">p</dynam>
                      <dynam xml:id="u1jzckkq" place="below" staff="5" tstamp="1" val="61" vgrp="793">p</dynam>
                      <dynam xml:id="vgbety6f" place="above" staff="9" tstamp="1" val="61" vgrp="793">p</dynam>
+                     <tie xml:id="hasse.m175.st1.tie" staff="1" startid="#yi6smi7" endid="#ns40qxi" />
                   </measure>
                   <pb xml:id="kfoh0uv" n="16" facs="#surface_caf75dc85197" />
                   <measure xml:id="ck4kss3" n="176" facs="#zone_c238294c506649ccb5">
@@ -23362,7 +23366,7 @@
                               <note xml:id="u13l731p" dur="16" oct="5" pname="d" stem.dir="down" />
                               <note xml:id="v1x0x6pi" dur="16" oct="4" pname="b" stem.dir="down" />
                            </beam>
-                           <note xml:id="w1ugitx5" dur="8" oct="4" pname="a" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="w1ugitx5" dur="8" oct="4" pname="a" grace="acc" stem.dir="up" />
                            <note xml:id="y13kbjxg" dur="2" oct="4" pname="g" stem.dir="up" />
                         </layer>
                      </staff>
@@ -23567,7 +23571,7 @@
                               <note xml:id="j1q7z43f" dur="16" oct="4" pname="a" stem.dir="up" />
                               <note xml:id="k1v2q1pd" dur="16" oct="4" pname="g" stem.dir="up" />
                            </beam>
-                           <note xml:id="lag9jn7" dur="8" oct="4" pname="f" grace="unacc" stem.dir="up" stem.mod="1slash" accid.ges="s" />
+                           <note xml:id="lag9jn7" dur="8" oct="4" pname="f" grace="acc" stem.dir="up" accid.ges="s" />
                            <note xml:id="o14040fw" dur="4" oct="4" pname="e" stem.dir="up" />
                         </layer>
                      </staff>
@@ -23742,7 +23746,7 @@
                               <note xml:id="bvestghy" dur="16" oct="4" pname="b" stem.dir="down" />
                               <note xml:id="z1plgddb" dur="16" oct="4" pname="a" stem.dir="down" />
                            </beam>
-                           <note xml:id="d1ui0cd4" dur="8" oct="4" pname="g" grace="unacc" stem.dir="up" stem.mod="1slash" />
+                           <note xml:id="d1ui0cd4" dur="8" oct="4" pname="g" grace="acc" stem.dir="up" />
                            <note xml:id="g1bhaivu" dur="4" oct="4" pname="f" stem.dir="up" accid.ges="s" />
                         </layer>
                      </staff>
@@ -25024,7 +25028,6 @@
                      <tie xml:id="n1h89xvq" startid="#mm7go0f" endid="#a1kciuj1" />
                      <tie xml:id="p1jycarv" startid="#o1a2c1sf" endid="#c10qetqn" />
                      <slur xml:id="sbc2oaw1" startid="#p83kwnj" endid="#ry6pzx" />
-                     <slur xml:id="c1awowrg" startid="#a92iar7" endid="#hcekqae" />
                      <tie xml:id="k132npnz" startid="#j4p4zl1" endid="#o5bse23" />
                   </measure>
                   <measure xml:id="qpbcusv" n="197" facs="#zone_49d20724f11c43918b">
@@ -25854,7 +25857,7 @@
                   <measure xml:id="i1v41nyj" n="204" facs="#zone_875880fb34ea4bb49b">
                      <harm xml:id="pg49_fb_15" staff="5" tstamp="1">
                        <fb>
-                         <f>6</f>
+                         <f>6♯</f>
                          <f>4</f>
                          <f>3</f>
                        </fb>
@@ -27836,6 +27839,8 @@
                      </staff>
                      <slur xml:id="sh41g531" startid="#sgyw8p6" endid="#t1glz9qe" />
                      <slur xml:id="scpkptz2" startid="#x14ysmas" endid="#y3gj3dd" />
+                     <tie xml:id="hasse.m220.st2.tie" staff="2" startid="#un94leb" endid="#j172cyyg" curvedir="above" />
+                     <tie xml:id="hasse.m220.st6.tie" staff="6" startid="#di2td1w" endid="#p1jwnzw3" />
                   </measure>
                   <pb xml:id="n115zkw2" n="19" facs="#surface_9c9124c1e2aa" />
                   <measure xml:id="f1hzke4t" n="221" facs="#zone_11ec56a6c84c48b496">
@@ -29670,7 +29675,7 @@
                      </harm>
                      <harm xml:id="pg52_fb_4" staff="5" tstamp="2">
                        <fb>
-                         <f>6</f>
+                         <f>6♯</f>
                        </fb>
                      </harm>
                      <staff xml:id="v9isoio" n="1">
@@ -30246,7 +30251,7 @@
                      </harm>
                      <harm xml:id="pg52_fb_11" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -30824,7 +30829,7 @@
                      </harm>
                      <harm xml:id="pg52_fb_18" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -31980,13 +31985,13 @@
                         <layer xml:id="b15mbo6n" n="1">
                            <beam xml:id="e12xdx4h">
                               <note xml:id="c1dca52s" dur="16" oct="5" pname="g" stem.dir="down" />
-                              <note xml:id="vsfgtyth" dur="8" oct="5" pname="a" stem.dir="up" grace="unacc" stem.mod="1slash" />
+                              <note xml:id="vsfgtyth" dur="8" oct="5" pname="a" stem.dir="up" grace="acc" />
                               <note xml:id="dog1wf4" dur="16" oct="5" pname="b" stem.dir="down" />
                               <note xml:id="f1c669qo" dur="16" oct="5" pname="e" stem.dir="down" />
-                              <note xml:id="vsfbghhj" dur="8" oct="5" pname="f" stem.dir="up" accid.ges="s" grace="unacc" stem.mod="1slash" />
+                              <note xml:id="vsfbghhj" dur="8" oct="5" pname="f" stem.dir="up" accid.ges="s" grace="acc" />
                               <note xml:id="bfghyye" dur="16" oct="5" pname="g" stem.dir="down" />
                               <note xml:id="j1b64gu" dur="16" oct="5" pname="c" stem.dir="down" accid.ges="s" />
-                              <note xml:id="vsrgftt" dur="8" oct="5" pname="d" stem.dir="up" grace="unacc" stem.mod="1slash" />
+                              <note xml:id="vsrgftt" dur="8" oct="5" pname="d" stem.dir="up" grace="acc" />
                               <note xml:id="k1h2syhe" dur="16" oct="5" pname="e" stem.dir="down" />
                            </beam>
                         </layer>
@@ -32427,6 +32432,7 @@
                         </layer>
                      </staff>
                      <slur xml:id="szv2qnq1" startid="#g6awbnn" endid="#hgaus49" />
+                     <tie xml:id="hasse.m273.st1.tie" staff="1" startid="#bnfthtyy" endid="#r1g61tvv" />
                   </measure>
                   <pb xml:id="n1llqjol" n="22" facs="#surface_daaf31eb8fdd" />
                   <measure xml:id="f1w53ord" n="274" facs="#zone_0c3442635636402e97">
@@ -39238,6 +39244,8 @@
                            </beam>
                         </layer>
                      </staff>
+                     <tie xml:id="hasse.m368.st1.tie" staff="1" startid="#goo9lns" endid="#wuihaxw" curvedir="above" />
+                     <tie xml:id="hasse.m368.st2.tie" staff="2" startid="#cm585od" endid="#jxczclm" />
                   </measure>
                   <pb xml:id="s1tikgl6" n="27" facs="#surface_04bf8b4cf876" />
                   <measure xml:id="kpiyblc" n="369" facs="#zone_d68b4a66625341c792">
@@ -41225,7 +41233,7 @@
                      </harm>
                      <harm xml:id="pg60_fb_9" staff="5" tstamp="3">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -41522,7 +41530,7 @@
                      </harm>
                      <harm xml:id="pg60_fb_12" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -41713,7 +41721,7 @@
                      </harm>
                      <harm xml:id="pg60_fb_15" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
@@ -42399,7 +42407,7 @@
                      </harm>
                      <harm xml:id="pg61_fb_4" staff="5" tstamp="2">
                        <fb>
-                         <f>4</f>
+                         <f>4♯</f>
                          <f>2</f>
                        </fb>
                      </harm>
