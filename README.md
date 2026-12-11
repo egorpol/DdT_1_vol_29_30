@@ -2,7 +2,9 @@
 
 This repository contains a work-in-progress scholarly MEI edition of *Instrumentalkonzerte deutscher Meister*, edited by Arnold Schering and published in 1907 as volumes 29/30 of the first series of *Denkmäler deutscher Tonkunst*.
 
-The edition began with page-level optical music recognition (OMR) data from [musiconn.scoresearch](https://www.musiconn.de/services/musiconnscoresearch), which is being corrected against the [Bayerische Staatsbibliothek digital facsimile](https://www.digitale-sammlungen.de/en/view/bsb00023250). Editorial work is carried out with [mei-friend](https://mei-friend.mdw.ac.at/). The corpus is at the proofreading stage: 300 page-level files cover the full score, and one work (Pisendel) has been assembled.
+The edition began with page-level optical music recognition (OMR) data from [musiconn.scoresearch](https://www.musiconn.de/services/musiconnscoresearch), which is being corrected against the [Bayerische Staatsbibliothek digital facsimile](https://www.digitale-sammlungen.de/en/view/bsb00023250). Editorial work is carried out with [mei-friend](https://mei-friend.mdw.ac.at/). The corpus is at the proofreading stage: 300 page-level files cover the full score, and two works (Pisendel and Hasse) have been assembled.
+
+View it in the browser (Pisendel and Hasse; remaining works pending): https://egorpol.github.io/DdT_1_vol_29_30/
 
 ## Edition at a glance
 
@@ -12,7 +14,7 @@ The edition began with page-level optical music recognition (OMR) data from [mus
 | Encoding            | MEI 5.1; work files move to the Common Music Notation customization with their publication header (Pisendel since 2026-10-27) |
 | Editorial unit      | One MEI file per complete work                               |
 | Facsimile alignment | IIIF-linked surfaces with measure-level zones                |
-| Current state       | Pisendel and Hasse combined; page-level proofreading under way for C. P. E. Bach and Graupner; the others pending |
+| Current state       | Pisendel and Hasse combined; page-level proofreading under way for C. P. E. Bach, Telemann, and Graupner; the others pending |
 
 ## Source edition
 
@@ -45,7 +47,7 @@ The status describes the complete work-level file, not the presence or edit hist
 | Johann Georg Pisendel | Konzert für Violine und Streichorchester | 1–32 | 00031–00062 | `pisendel_violin_concerto` | combined | Francy Häring |
 | Johann Adolf Hasse | Konzert für Flöte, zwei Violinen, Viola und Bass | 33–61 | 00063–00091 | `hasse_flute_concerto` | combined | Jingyu Tu |
 | Carl Philipp Emanuel Bach | Concerto a Cembalo concertato, 2 Violini, Viola e Basso | 62–102 | 00092–00132 | `cpe_bach_keyboard_concerto` | pending | Lea Meret Beck |
-| Georg Philipp Telemann | Konzert für Violine und Streichorchester, 2 Flöten, 2 Oboen, 2 Trompeten und Pauken | 103–195 | 00133–00225 | `telemann_violin_concerto` | pending | — |
+| Georg Philipp Telemann | Konzert für Violine und Streichorchester, 2 Flöten, 2 Oboen, 2 Trompeten und Pauken | 103–195 | 00133–00225 | `telemann_violin_concerto` | pending | Francy Häring |
 | Christoph Graupner | Concerto a 2 Flauti traversieri, 2 Hautbois, 2 Violini, Viola e Cembalo | 196–220 | 00226–00250 | `graupner_concerto_2_flutes_2_oboes` | pending | You Zhou |
 | Gottfried Heinrich Stölzel | Concerto grosso a quattro Chori | 221–272 | 00251–00302 | `stoelzel_concerto_grosso_quattro_chori` | pending | — |
 | Conrad Friedrich Hurlebusch | Konzert für 2 Oboen, Fagott, Solovioline und Streichorchester | 273–300 | 00303–00330 | `hurlebusch_concerto_2_oboes_fagott_violin` | pending | — |
@@ -117,7 +119,7 @@ A work's publication header records these responsibilities in `titleStmt/respStm
 | Contributor    | Page-level OMR correction           | Work-level correction                                                 |
 | -------------- | ----------------------------------- | --------------------------------------------------------------------- |
 | Lea Meret Beck | C. P. E. Bach (in progress)         | —                                                                     |
-| Francy Häring  | Pisendel                            | Pisendel (through 2026-10-07)                                         |
+| Francy Häring  | Pisendel; Telemann (in progress)    | Pisendel (through 2026-10-07)                                         |
 | Egor Polyakov  | pages 2, 3, 22 (Dorico re-encoding) | Work-level assembly of all works (Pisendel and Hasse so far); their metadata |
 | Jingyu Tu      | Hasse                               | —                                                                     |
 | You Zhou       | Graupner (in progress)              | —                                                                     |
