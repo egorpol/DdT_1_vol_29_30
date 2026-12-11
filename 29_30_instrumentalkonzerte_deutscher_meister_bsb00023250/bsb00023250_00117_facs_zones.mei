@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:04:41">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:07:29">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1095,7 +1095,7 @@
                      </staff>
                      <staff xml:id="oq2cfrt" n="5">
                         <layer xml:id="p9hd68b" n="1">
-                           <mSpace xml:id="rstxpr" />
+                           <mRest xml:id="rstxpr" />
                         </layer>
                      </staff>
                      <staff xml:id="wpud4y9" n="6">
@@ -1122,7 +1122,11 @@
                               </note>
                               <note xml:id="b1gs8u8n" oct="5" pname="d" />
                            </chord>
-                           <note xml:id="c1n1v2ke" dur.ppq="8" dur="4" oct="4" pname="b" stem.dir="up" />
+                           <chord xml:id="cbt86ul2" dur="4" stem.dir="up">
+                              <note xml:id="c1n1v2ke" dur.ppq="8" oct="4" pname="d"/>
+                              <note xml:id="np1dvmy2" oct="4" pname="b"/>
+                              <note xml:id="nontq5q1" oct="4" pname="e"/>
+                           </chord>
                         </layer>
                      </staff>
                      <staff xml:id="v1e9imq5" n="8">
@@ -1142,6 +1146,7 @@
                      </staff>
                      <trill xml:id="ycra2ck" staff="4" startid="#w76ho6y" />
                      <trill xml:id="g1ipcx9h" staff="6" startid="#ecl0qcu" />
+                     <trill xml:id="tq50wce" staff="8" startid="#k3x2kyj"/>
                   </measure>
                   <measure xml:id="eekd9k3" n="13" facs="#zone_3ccb58b638a147d482">
                      <staff xml:id="npz5m7g" n="1">
