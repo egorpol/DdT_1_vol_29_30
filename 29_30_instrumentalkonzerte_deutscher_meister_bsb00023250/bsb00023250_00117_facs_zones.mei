@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-09T17:22:50">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T08:48:05">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -65,8 +65,8 @@
                <scoreDef xml:id="volyyk2">
                   <staffGrp xml:id="y174kr0x">
                      <staffDef xml:id="P1" n="1" lines="5" ppq="8">
-                        <label xml:id="z1p5uu3m">System 1</label>
-                        <labelAbbr xml:id="b1mxc2xg">Prt1</labelAbbr>
+                        <label xml:id="z1p5uu3m"></label>
+                        <labelAbbr xml:id="b1mxc2xg"></labelAbbr>
                         <instrDef xml:id="d1vuwsgk" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
                         <clef xml:id="mxqtufn" shape="G" line="2" />
                         <keySig xml:id="n1m4e6kn" sig="1f" />
@@ -74,8 +74,8 @@
                      </staffDef>
                      <staffGrp xml:id="P2" bar.thru="true">
                         <grpSym xml:id="g11hvggx" symbol="brace" />
-                        <label xml:id="g2vkiy1">System 2</label>
-                        <labelAbbr xml:id="i1bv9iyl">Prt2</labelAbbr>
+                        <label xml:id="g2vkiy1"></label>
+                        <labelAbbr xml:id="i1bv9iyl"></labelAbbr>
                         <instrDef xml:id="k1fdw599" midi.channel="1" midi.instrnum="0" midi.volume="77%" />
                         <staffDef xml:id="m3cleml" n="2" lines="5" ppq="8">
                            <clef xml:id="t1d3skd6" shape="G" line="2" />
@@ -89,24 +89,24 @@
                         </staffDef>
                      </staffGrp>
                      <staffDef xml:id="P3" n="4" lines="5" ppq="8">
-                        <label xml:id="q14dmqby">System 4</label>
-                        <labelAbbr xml:id="s1kwmhbz">Prt4</labelAbbr>
+                        <label xml:id="q14dmqby"></label>
+                        <labelAbbr xml:id="s1kwmhbz"></labelAbbr>
                         <instrDef xml:id="u3ocpqd" midi.channel="10" midi.instrnum="0" midi.volume="77%" />
                         <clef xml:id="d1acn3wt" shape="F" line="4" />
                         <keySig xml:id="e16ue22u" sig="1f" />
                         <meterSig xml:id="f1tb06jx" count="2" unit="4" />
                      </staffDef>
                      <staffDef xml:id="P4" n="5" lines="5" ppq="8">
-                        <label xml:id="c153r06i">System 5</label>
-                        <labelAbbr xml:id="e1pyi1m4">Prt5</labelAbbr>
+                        <label xml:id="c153r06i"></label>
+                        <labelAbbr xml:id="e1pyi1m4"></labelAbbr>
                         <instrDef xml:id="g1sm17qm" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
                         <clef xml:id="p1o3wj50" shape="G" line="2" />
                         <keySig xml:id="q12wmqg8" sig="1f" />
                         <meterSig xml:id="r1ygfbey" count="2" unit="4" />
                      </staffDef>
                      <staffDef xml:id="P5" n="6" lines="5" ppq="8">
-                        <label xml:id="y1y3q5wl">System 6</label>
-                        <labelAbbr xml:id="a1dwq453">Prt6</labelAbbr>
+                        <label xml:id="y1y3q5wl"></label>
+                        <labelAbbr xml:id="a1dwq453"></labelAbbr>
                         <instrDef xml:id="c1jurave" midi.channel="12" midi.instrnum="0" midi.volume="77%" />
                         <clef xml:id="l11n2xa7" shape="F" line="4" />
                         <keySig xml:id="m106no60" sig="1f" />
@@ -114,8 +114,8 @@
                      </staffDef>
                      <staffGrp xml:id="P6" bar.thru="true">
                         <grpSym xml:id="i13ac6b8" symbol="brace" />
-                        <label xml:id="igf1d2b">System 7</label>
-                        <labelAbbr xml:id="kq0xq3v">Prt7</labelAbbr>
+                        <label xml:id="igf1d2b"></label>
+                        <labelAbbr xml:id="kq0xq3v"></labelAbbr>
                         <instrDef xml:id="m1aqii6w" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
                         <staffDef xml:id="o1jwyk9m" n="7" lines="5" ppq="8">
                            <clef xml:id="v3n5i8g" shape="G" line="2" />
@@ -455,7 +455,7 @@
                      </staff>
                      <staff xml:id="b1k7npov" n="5">
                         <layer xml:id="cxiss08" n="1">
-                           <mSpace xml:id="ea0v9l4" />
+                           <mRest xml:id="ea0v9l4" />
                         </layer>
                      </staff>
                      <staff xml:id="hp6m90q" n="6">
@@ -479,7 +479,11 @@
                               </note>
                               <note xml:id="okigsa9" oct="4" pname="e" />
                            </chord>
-                           <note xml:id="p18wuekg" dur.ppq="8" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <chord xml:id="cm3jdea1" dur="4" stem.dir="up">
+                              <note xml:id="p18wuekg" dur.ppq="8" oct="4" pname="c"/>
+                              <note xml:id="n7o1pjv1" oct="4" pname="a"/>
+                              <note xml:id="nf7k28u1" oct="4" pname="e"/>
+                           </chord>
                         </layer>
                      </staff>
                      <staff xml:id="h1i6s6sc" n="8">
