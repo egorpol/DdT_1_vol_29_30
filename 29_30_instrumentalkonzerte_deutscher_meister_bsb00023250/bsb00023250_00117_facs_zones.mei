@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:24:02">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:32:05">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1684,6 +1684,9 @@
                      <tie xml:id="a1thft6z" startid="#zuda2i5" endid="#oelxczi" />
                      <dynam xml:id="dw63hgg1" staff="1" startid="#y1xitmyl">p</dynam>
                      <dynam xml:id="db68pb41" staff="2" startid="#epuconq">p</dynam>
+                     <slur xml:id="s5n6i3n1" endid="#cmcic9k" curvedir="below" staff="3" startid="#i1q6xnyr"/>
+                     <tie xml:id="tpqctzo2" endid="#e1a9or8d" staff="4" startid="#q1yiiwnd"/>
+                     <tie xml:id="tox6kmq2" endid="#y1bna1ta" staff="8" startid="#g6mm5rq"/>
                   </measure>
                   <measure xml:id="chyybzp" n="19" facs="#zone_f10ea51ecdcd450594">
                      <staff xml:id="l18rqobf" n="1">
@@ -1701,18 +1704,16 @@
                               <note xml:id="x1efcc8e" dur.ppq="4" dur="8" oct="4" pname="f" stem.dir="down" />
                               <note xml:id="y1jcfwsk" dur.ppq="4" dur="8" oct="5" pname="a" stem.dir="down" />
                            </beam>
-                           <space xml:id="z1rg9zyk" dur.ppq="8" dur="4" />
-                        </layer>
+									<note xml:id="nowb2631" dur="4" oct="4" pname="d" stem.dir="up"/>                        </layer>
                      </staff>
                      <staff xml:id="ud5liay" n="3">
                         <layer xml:id="a1lnky5i" n="5">
                            <beam xml:id="b1y7j67h">
-                              <note xml:id="cmcic9k" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="down" />
-                              <note xml:id="d8j9pc1" dur.ppq="4" dur="8" oct="4" pname="f" stem.dir="down" />
+                              <note xml:id="cmcic9k" dur="8" dur.ppq="4" oct="3" pname="a" stem.dir="down"/>
+                              <note xml:id="d8j9pc1" dur="8" dur.ppq="4" oct="4" pname="d" stem.dir="down"/>
+                              <note xml:id="nquwnau1" dur="8" oct="4" pname="f" stem.dir="down"/>
+                              <note xml:id="n5t0mzo1" dur="8" oct="4" pname="a" stem.dir="down"/>
                            </beam>
-                           <note xml:id="e19ofa9w" dur.ppq="4" dur="8" oct="4" pname="a" stem.dir="down" />
-                           <space xml:id="f13yq6dx" dur.ppq="4" dur="8" />
-                           <clef xml:id="r116pwtv" shape="G" line="2" />
                         </layer>
                      </staff>
                      <staff xml:id="bh1qb2c" n="4">
@@ -1722,14 +1723,12 @@
                               <note xml:id="hidiln1" dur.ppq="4" dur="8" oct="3" pname="d" stem.dir="down" />
                               <note xml:id="kpnnlxk" dur.ppq="4" dur="8" oct="3" pname="f" stem.dir="down" />
                               <note xml:id="l1o1unsu" dur.ppq="4" dur="8" oct="3" pname="a" stem.dir="down" />
-                              <clef xml:id="wncrv2a" shape="C" line="3" />
                            </beam>
                         </layer>
                      </staff>
                      <staff xml:id="b13c3joy" n="5">
                         <layer xml:id="c1ik7hvb" n="1">
-                           <mSpace xml:id="e1pjwrzl" />
-                           <clef xml:id="py7zjtx" shape="F" line="4" />
+                           <mRest xml:id="e1pjwrzl" />
                         </layer>
                      </staff>
                      <staff xml:id="lul1i2y" n="6">
@@ -1739,30 +1738,35 @@
                               <note xml:id="p1anzgv4" dur.ppq="4" dur="8" oct="3" pname="d" stem.dir="down" />
                               <note xml:id="q1w7a9b5" dur.ppq="4" dur="8" oct="3" pname="f" stem.dir="down" />
                               <note xml:id="r1d58by7" dur.ppq="4" dur="8" oct="3" pname="a" stem.dir="down" />
-                              <clef xml:id="c63j8e6" shape="G" line="2" />
                            </beam>
                         </layer>
                      </staff>
                      <staff xml:id="r4p66hu" n="7">
                         <layer xml:id="t1h7jccu" n="1">
-                           <note xml:id="u1y6xoau" dur.ppq="8" dur="4" oct="5" pname="d" stem.dir="up" />
-                           <space xml:id="v1faqvg6" dur.ppq="8" dur="4" />
-                           <clef xml:id="n2e7f8r" shape="F" line="4" />
+                           <chord xml:id="cr65qwm1" dur="4" stem.dir="up">
+                              <note xml:id="u1y6xoau" dur.ppq="8" oct="4" pname="f"/>
+                              <note xml:id="nchwgoz1" oct="5" pname="d"/>
+                              <note xml:id="nsxv13s1" oct="4" pname="a"/>
+                           </chord>
+                           <chord xml:id="crm6d1r1" dur="4" stem.dir="up">
+                              <note xml:id="nsud99o1" oct="4" pname="a"/>
+                              <note xml:id="nl61jf6" oct="4" pname="d"/>
+                              <note xml:id="n6nta3f" oct="4" pname="f"/>
+                           </chord>
                         </layer>
                      </staff>
                      <staff xml:id="s1w467p0" n="8">
                         <layer xml:id="wpyc3kx" n="5">
                            <beam xml:id="x1gty1vo">
-                              <note xml:id="y1bna1ta" dur.ppq="4" dur="8" oct="3" pname="d" stem.dir="down" />
-                              <note xml:id="z1x04x3j" dur.ppq="4" dur="8" oct="3" pname="f" stem.dir="down" />
+                              <note xml:id="y1bna1ta" dur="8" dur.ppq="4" oct="2" pname="a" stem.dir="down"/>
+                              <note xml:id="z1x04x3j" dur="8" dur.ppq="4" oct="3" pname="d" stem.dir="down"/>
+                              <note xml:id="n9mbnn2" dur="8" oct="3" pname="f" stem.dir="down"/>
+                              <note xml:id="nbrxtxr1" dur="8" oct="3" pname="a" stem.dir="down"/>
                            </beam>
-                           <note xml:id="ak1wrc" dur.ppq="4" dur="8" oct="3" pname="a" stem.dir="down" />
-                           <space xml:id="b1vdu3e8" dur.ppq="4" dur="8" />
-                           <clef xml:id="o12r4r3a" shape="G" line="2" />
                         </layer>
                      </staff>
-                     <dynam xml:id="f14var20" place="above" staff="4" tstamp="1.5" val="61" vgrp="704">p</dynam>
-                     <dynam xml:id="i153rsu" place="below" staff="4" tstamp="2" val="61" vgrp="793">p</dynam>
+                     <dynam xml:id="dl4u7l7" staff="3" startid="#d8j9pc1">p</dynam>
+                     <dynam xml:id="dbxmfho2" staff="4" startid="#hidiln1">p</dynam>
                   </measure>
                   <pb xml:id="b1res7bg" />
                   <measure xml:id="rn07c6m" n="20" facs="#zone_c4ae242634e0484e84">
