@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:14:55">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T09:17:13">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1456,13 +1456,12 @@
                      <staff xml:id="jrk47i" n="4">
                         <layer xml:id="k1xw70sx" n="1">
                            <note xml:id="l4s3jz8" dur.ppq="16" dur="2" oct="2" pname="a" stem.dir="up">
-                              <artic xml:id="n197j0gv" artic="ten" />
                            </note>
                         </layer>
                      </staff>
                      <staff xml:id="o1pmk3tf" n="5">
                         <layer xml:id="pihnd77" n="1">
-                           <mSpace xml:id="rub6q65" />
+                           <mRest xml:id="rub6q65" />
                         </layer>
                      </staff>
                      <staff xml:id="s1kd7s4c" n="6">
@@ -1483,7 +1482,13 @@
                                  <note xml:id="vm7dneh" oct="4" pname="a" />
                                  <note xml:id="wduo3l9" oct="5" pname="d" />
                               </chord>
-                              <note xml:id="xm8162w" dur.ppq="4" dur="8" oct="4" pname="f" stem.dir="down" />
+                              <chord xml:id="cnt4m3g" dur="8" stem.dir="down">
+                                 <note xml:id="xm8162w" dur.ppq="4" oct="4" pname="f"/>
+                                 <note xml:id="n6t9ule1" oct="5" pname="e"/>
+                                 <note xml:id="n6x3nwd" oct="5" pname="c">
+                                    <accid xml:id="ahih6w3" accid="s"/>
+                                 </note>
+                              </chord>
                               <chord xml:id="zad2o77" dur.ppq="4" dur="8" stem.dir="down">
                                  <note xml:id="y8zroqi" oct="4" pname="a" />
                                  <note xml:id="a11e36jj" oct="5" pname="d" />
