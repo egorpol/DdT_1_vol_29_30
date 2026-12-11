@@ -18,7 +18,7 @@
                <name xml:id="n107d5k7">Verovio</name>
                <p xml:id="p11iba5x">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T08:48:05">
+            <application xml:id="a7yu0c" startdate="2026-12-09T17:19:53" version="1.4.2" enddate="2026-12-11T08:49:33">
                <name xml:id="n0ct6zn2">mei-friend</name>
                <p xml:id="p5079401">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -546,7 +546,7 @@
                      </staff>
                      <staff xml:id="opgoajj" n="5">
                         <layer xml:id="pih6q4f" n="1">
-                           <mSpace xml:id="rle3w14" />
+                           <mRest xml:id="rle3w14" />
                         </layer>
                      </staff>
                      <staff xml:id="x1626gx1" n="6">
@@ -569,9 +569,14 @@
                            <note xml:id="j18sxqz7" dur.ppq="8" dur="4" oct="4" pname="g" stem.dir="up" />
                         </layer>
                         <layer xml:id="k1304ddb" n="2">
-                           <note xml:id="lfnrry6" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="down" />
-                           <note xml:id="m1oshwux" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="down" />
-                           <note xml:id="n1yoxq6g" dur.ppq="4" dur="8" oct="4" pname="e" stem.dir="down" />
+                           <beam xml:id="bj2phdl1">
+                              <note xml:id="lfnrry6" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="down"/>
+                              <note xml:id="nm5ozje" dur="8" oct="4" pname="c" stem.dir="down">
+                                 <accid xml:id="a3llni7" accid="s"/>
+                              </note>
+                              <note xml:id="m1oshwux" dur.ppq="4" dur="8" oct="4" pname="d" stem.dir="down"/>
+                              <note xml:id="n1yoxq6g" dur.ppq="4" dur="8" oct="4" pname="e" stem.dir="down"/>
+                           </beam>
                         </layer>
                      </staff>
                      <staff xml:id="g6a7vwd" n="8">
