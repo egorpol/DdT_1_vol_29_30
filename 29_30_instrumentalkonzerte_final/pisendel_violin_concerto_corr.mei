@@ -29,7 +29,7 @@
 <pubStmt>
 <publisher>CAMAT Corpus Editions</publisher>
 <date isodate="2019-02-12" type="encoding-date">2019-02-12</date>
-<date isodate="2026-12-11" type="last-updated">2026-12-11</date>
+<date isodate="2026-12-12" type="last-updated">2026-12-12</date>
 <identifier type="URI">https://github.com/egorpol/DdT_1_vol_29_30/blob/main/29_30_instrumentalkonzerte_final/pisendel_violin_concerto_corr.mei</identifier>
 <availability>
 <useRestrict>MEI data released under <ref target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</ref>.</useRestrict>
@@ -117,6 +117,11 @@
 </work>
 </workList>
 <revisionDesc>
+<change isodate="2026-12-12" resp="#resp.camat #resp.polyakov">
+<changeDesc>
+<p>Removed 55 redundant mid-score scoreDef elements (42 key-signature-only, three staff-11 bass-clef repetitions, five leftover full-page staff-group definitions on pp. 6, 11, 22, 28 and 31, and five empty scoreDef elements) and simplified the p. 17 movement-opening scoreDef pg47_m19ids8kxd to its 3/8 meterSig alone, eliminating spurious cautionary key signatures on 50 systems and spurious cautionary clefs on 9 systems while preserving all four genuine meter/clef transitions (pp. 3, 4, 13 and 17) and all musical events and IDs.</p>
+</changeDesc>
+</change>
 <change isodate="2026-12-11" resp="#resp.camat #resp.polyakov">
 <changeDesc>
 <p>Measure-by-measure visual collation of all 480 measures (pp. 1-32, BSB images 00031-00062) against the DdT 1907 facsimile: applied 108 editor-adjudicated encoding fixes across 73 measures (out of 118 reviewed findings; eight readings retained as encoded and two DdT 1907 print notes in mm. 220 and 302 left unchanged). Updates comprise 26 ornament fixes (14 existing unslashed appoggiaturas normalized to grace="acc" without stem.mod="1slash", 11 omitted unslashed appoggiaturas inserted across mm. 116, 118, 120, 182, 190, 198 and 199 so all 27 grace notes carry grace="acc", one missing trill restored in m. 181, and two hidden single-note arpeggios removed in mm. 1 and 402); 26 dynamics, direction and tempo fixes (including moving Allegro. tzig2eg1 in m. 202 to staff 1 tstamp 1 with trailing period, restoring cues Bassi., senza Fagotti and Oboi., fixing dynamic text, placement and staff assignments, and removing stray dynamics on tacet staves); 20 slur and tie fixes (giving the three cross-page ties at mm. 447-448 persistent IDs, converting a slur to a tie in m. 176, correcting staff assignments, adding missing slurs and removing stray or duplicate slurs); 15 pitch and tuplet fixes (including restoring three 32nd-note beams and registering two hidden 3:4 tuplets in m. 433 in annotation editorial.pisendel.three-32nd-groups); six figured-bass sharp-suffix normalizations (6♯ in mm. 178, 190, 193 and 194, 5♯ in m. 193, and 4♯ in m. 194, with source-reading annotation editorial.pisendel.m194-figured-bass documenting the retained DdT 1907 figures in m. 194); six redundant printed-accidental removals retaining @accid.ges; five mSpace-to-mRest restorations in mm. 86 and 214; two double barlines restored in mm. 26 and 36; and two secondary beam-break corrections in mm. 247 and 249.</p>
@@ -2564,7 +2569,6 @@
                      <slur xml:id="sw4buk5" endid="#t146q2uk" staff="4" startid="#rylewki" />
                      <slur xml:id="sctiuik1" endid="#yu65tiy" staff="4" startid="#w1l76n5b" />
                   </measure>
-                  <scoreDef xml:id="rv58mwf" />
                   <measure xml:id="hjgdxca" n="15" facs="#zone_beffdff7e8514748a5">
                      <harm xml:id="nsjn34" staff="7" tstamp="1">
                         <fb>
@@ -4587,7 +4591,6 @@
                      <trill xml:id="t82dpup1" staff="3" startid="#wwjblc1" />
                      <trill xml:id="tfdgiow1" staff="4" startid="#b1wmmdt8" />
                   </measure>
-                  <scoreDef xml:id="hghjfqw" />
                   <measure xml:id="xyd3z98" n="32" facs="#zone_c63b34f2a6ef4a4e96">
                      <staff xml:id="kerij3745" n="1">
                         <layer xml:id="kwermjrt9374" n="1">
@@ -5064,7 +5067,6 @@
                      <slur xml:id="sgo024x1" endid="#p10yixuf" staff="4" startid="#oicwf9i" />
                      <slur xml:id="sv20tsu2" endid="#vu7umq7" staff="4" startid="#t11er2bo" />
                   </measure>
-                  <scoreDef xml:id="h6b9vwg" />
                   <measure xml:id="x106o5ds" n="35" facs="#zone_edf8a01618ff4ba9a3">
                      <staff xml:id="kmnj82364" n="1">
                         <layer xml:id="zwehdnv8395" n="1">
@@ -6170,14 +6172,6 @@
                      <slur xml:id="d1swpss3" startid="#cjn9s3" endid="#f1aelqw" />
                   </measure>
                   <sb xml:id="s1mtcvn4" />
-                  <scoreDef xml:id="tgajpyn">
-                     <keySig xml:id="u1jzbps9" sig="2s" />
-                  </scoreDef>
-                  <scoreDef>
-                     <staffGrp xml:id="jdfh798">
-                        <staffDef xml:id="jsdfiuibh" n="11" lines="5" clef.shape="F" clef.line="4"/>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="i19terov" n="44" facs="#zone_ea65f6e0240047469a">
                      <harm xml:id="jdsvn7" staff="7" tstamp="1">
                         <fb>
@@ -6769,14 +6763,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="q1kqq1vl" n="5" facs="#surface_5d8cd549c73a" />
-                  <scoreDef xml:id="hsdgbwe">
-                     <keySig xml:id="hsdie" sig="2s"/>
-                     <staffGrp xml:id="sdbhge7">
-                        <staffDef xml:id="jskd9" n="11">
-                           <clef xml:id="hsdjerr" shape="F" line="4"/>
-                        </staffDef>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="i18ge0zx" n="50" facs="#zone_50414447fc8748f699">
                      <dir xml:id="ksd934" place="above" staff="3" tstamp="1">Viol. conc.</dir>
                      <dir xml:id="nhwer" place="above" staff="11" tstamp="1">Cemb.II.</dir>
@@ -7340,12 +7326,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="tiqpprs" />
-                  <scoreDef xml:id="hsdzer">
-                     <keySig xml:id="hsdjer" sig="2s"/>
-                     <staffGrp xml:id="jsduhwez2" n="11">
-                        <staffDef xml:id="isdjnxb" n="11" clef.shape="F" clef.line="4"/>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="j1i46ny9" n="56" facs="#zone_26d8d1d58c6648c6ac">
                      <harm xml:id="ksdjv3" staff="11" tstamp="1">
                         <fb>
@@ -7825,9 +7805,6 @@
                      <slur xml:id="sslmgh31" endid="#nqsq0rz1" staff="3" startid="#nifn9wv2" />
                   </measure>
                   <sb xml:id="iy23gtk" />
-                  <scoreDef xml:id="k1arsfkp">
-                     <keySig xml:id="latlufj" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="y11hi7wi" n="61" facs="#zone_346f35f593ad4ae6bb">
                      <dir xml:id="hbvns83" place="above" tstamp="1" staff="4">Viol. I.</dir>
                      <dir xml:id="hbvn83" place="above" tstamp="1" staff="5">Viol. II.</dir>
@@ -8318,7 +8295,6 @@
                      <slur xml:id="sa2ee5p2" endid="#nj5hfbp1" staff="3" startid="#u1yphaxp" />
                   </measure>
                   <sb xml:id="n1t73yu1" />
-                  <scoreDef xml:id="jsdfh" keysig="2s" />
                   <measure xml:id="d8oogkd" n="66" facs="#zone_9132c46a6b754e7eb3">
                      <staff xml:id="jnshdu234" n="1">
                         <layer xml:id="bgfz723" n="1">
@@ -8801,75 +8777,6 @@
                      <slur xml:id="s8f0tdu2" endid="#nz1vuy71" staff="3" startid="#p1qi5fr1" />
                   </measure>
                   <pb xml:id="lbuqq9e" n="6" facs="#surface_6673c93b71c1" />
-                  <scoreDef xml:id="pg36_j1nxxas1">
-                     <staffGrp xml:id="pg36_mvivllc">
-                        <staffGrp xml:id="pg36_jewur" symbol="bracket">
-                           <staffGrp xml:id="pg36_P1" bar.thru="true">
-                              <grpSym xml:id="pg36_n222bo6" symbol="brace" />
-                              <instrDef xml:id="pg36_r52jucx" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg36_t5zwqpw" n="1" lines="5">
-                                 <clef xml:id="pg36_a1jji0ot" shape="G" line="2" />
-                                 <keySig xml:id="pg36_b1m3vd5" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg36_d1auy7h6" n="2" lines="5">
-                                 <clef xml:id="pg36_k181tzer" shape="G" line="2" />
-                                 <keySig xml:id="pg36_l1aw8h9c" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg36_P2" n="3" lines="5">
-                              <instrDef xml:id="pg36_t1req3li" midi.channel="8" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg36_c1sdu6dd" shape="G" line="2" />
-                              <keySig xml:id="pg36_d1t15par" sig="2s" />
-                           </staffDef>
-                           <staffGrp xml:id="pg36_P3" bar.thru="true">
-                              <grpSym xml:id="pg36_vzo0826" symbol="brace" />
-                              <instrDef xml:id="pg36_zhipk8" midi.channel="10" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg36_b1h9a9gj" n="4" lines="5">
-                                 <clef xml:id="pg36_i1gh5gfu" shape="G" line="2" />
-                                 <keySig xml:id="pg36_ji4zvwy" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg36_l13fibri" n="5" lines="5">
-                                 <clef xml:id="pg36_s1g7ua61" shape="G" line="2" />
-                                 <keySig xml:id="pg36_twe6vd5" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg36_P4" n="6" lines="5">
-                              <instrDef xml:id="pg36_z1j5dcu3" midi.channel="10" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg36_i1swzfn8" shape="C" line="3" />
-                              <keySig xml:id="pg36_jbxhhbq" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg36_P5" n="7" lines="5">
-                              <instrDef xml:id="pg36_i3dcm6" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg36_rnnww0u" shape="F" line="4" />
-                              <keySig xml:id="pg36_s1uvbsaa" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg36_P6" bar.thru="true">
-                           <grpSym xml:id="pg36_y7e95gj" symbol="brace" />
-                           <instrDef xml:id="pg36_cho1dlz" midi.channel="12" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg36_e1vhck3y" n="8" lines="5">
-                              <clef xml:id="pg36_l1db6pwq" shape="G" line="2" />
-                              <keySig xml:id="pg36_m1tm7zqw" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg36_odxdmr2" n="9" lines="5">
-                              <clef xml:id="pg36_v14on0dz" shape="F" line="4" />
-                              <keySig xml:id="pg36_w1twu1sd" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg36_P7" bar.thru="true">
-                           <grpSym xml:id="pg36_aubl80x" symbol="brace" />
-                           <instrDef xml:id="pg36_e1gqu2w0" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg36_g37u7tt" n="10" lines="5">
-                              <clef xml:id="pg36_n1ec2538" shape="G" line="2" />
-                              <keySig xml:id="pg36_o16qd3l4" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg36_qzi7wyq" n="11" lines="5">
-                              <clef xml:id="pg36_x15se4ae" shape="F" line="4" />
-                              <keySig xml:id="pg36_y1nddb0w" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="o19nbqkn" n="71" facs="#zone_889013ee59844d97a6">
                      <dir xml:id="sniew" place="above" staff="6" tstamp="1">Viola.</dir>
                      <staff xml:id="x10il5lk" n="1">
@@ -9455,9 +9362,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="y11a4b9k" />
-                  <scoreDef xml:id="biqbyld">
-                     <keySig xml:id="c1cat05o" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="n1j1pf7f" n="77" facs="#zone_b6d9e0f9d8ca4e8f86">
                      <dir xml:id="kwer8" place="above" staff="2" tstamp="1">Oboi.</dir>
                      <staff xml:id="w1cv6ukf" n="1">
@@ -10256,7 +10160,6 @@
                      <slur xml:id="s0prauf1" endid="#s9l8cie" staff="10" startid="#r1iiie8v" />
                   </measure>
                   <pb xml:id="g18zglts" n="7" facs="#surface_3ec0f6820b73" />
-                  <scoreDef xml:id="dfghwzer7" keysig="2s"/>
                   <measure xml:id="j1obutbw" n="83" facs="#zone_a741d88d3eb2459db9">
                      <dir xml:id="nwe93" place="above" staff="7" tstamp="1">Fagotti.</dir>
                      <staff xml:id="s13vq485" n="1">
@@ -10908,7 +10811,6 @@
                      <slur xml:id="s9mj1x11" endid="#e1dpp01p" staff="3" startid="#a10qs996" />
                   </measure>
                   <sb xml:id="ylo2j1d" />
-                  <scoreDef xml:id="sdfgvt62" keysig="2s"/>
                   <measure xml:id="n1q7fiil" n="90" facs="#zone_406baf227984458594">
                      <dir xml:id="jod94" place="above" staff="3" tstamp="1">Viol. conc.</dir>
                      <dir xml:id="me0" place="above" staff="11" tstamp="1">Cemb. II.</dir>
@@ -11555,7 +11457,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="c1ys04np" n="8" facs="#surface_2e10ddd49fcf" />
-                  <scoreDef keysig="2s"/>
                   <measure xml:id="f1vltpe6" n="98" facs="#zone_87a4df692acc4ba692">
                      <staff xml:id="oyvxstl" n="1">
                         <layer xml:id="qgywcaw" n="1">
@@ -12115,7 +12016,6 @@
                      <slur xml:id="siolo1h1" endid="#c1ldon0t" staff="3" startid="#za1oe6n" />
                   </measure>
                   <sb xml:id="gp0o19" />
-                  <scoreDef xml:id="nahf3" keysig="2s"/>
                   <measure xml:id="vo6tdfx" n="105" facs="#zone_a13419cb603c49d8a7">
                      <dir xml:id="kd93" place="above" staff="2" tstamp="1">Oboi.</dir>
                      <staff xml:id="e1i1wzni" n="1">
@@ -13038,7 +12938,6 @@
                      <slur xml:id="jzk1eug" startid="#ip6l8lz" endid="#l1kjaapl" />
                   </measure>
                   <pb xml:id="dadwca1" n="9" facs="#surface_b247be807d51" />
-                  <scoreDef xml:id="asxd23" keysig="2s"/>
                   <measure xml:id="gqpes6b" n="111" facs="#zone_aff12e784dc54343bc">
                      <staff xml:id="p1np1e1q" n="1">
                         <layer xml:id="rkfq8bh" n="1">
@@ -13996,7 +13895,6 @@
                      <slur xml:id="swrdmna" endid="#zj7dp95se" staff="10" startid="#zj7p95e" />
                   </measure>
                   <sb xml:id="j13d3z5w" />
-                  <scoreDef xml:id="axjgu345" keysig="2s"/>
                   <measure xml:id="y1wnt66x" n="117" facs="#zone_e7abad3b6b0f405aa5">
                      <dir xml:id="weimi83" place="above" staff="3" tstamp="1">Viol. conc.</dir>
                      <dir xml:id="jawn" place="above" staff="7" tstamp="1">Bassi.</dir>
@@ -14499,7 +14397,6 @@
                      <slur xml:id="sjxlw8l2" endid="#h1ungpzjs" staff="10" startid="#yrhg3qj3" />
                   </measure>
                   <sb xml:id="i1x5qjhp" />
-                  <scoreDef xml:id="axv623" keysig="2s"/>
                   <measure xml:id="xiq6sxk" n="123" facs="#zone_5fcde99a5aed48cf8a">
                      <staff xml:id="gp2abap" n="1">
                         <layer xml:id="j1aeumvw" n="1">
@@ -14983,7 +14880,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="x3og8qh" n="10" facs="#surface_e1ddea4ffbdb" />
-                  <scoreDef xml:id="nahv3" keysig="2s"/>
                   <measure xml:id="p13ikjyh" n="129" facs="#zone_4f3880ea289841efac">
                      <dir xml:id="jsu3" place="above" staff="4" tstamp="1">Viol. I.</dir>
                      <dir xml:id="jsud3" place="above" staff="5" tstamp="1">Viol. II.</dir>
@@ -15455,7 +15351,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="zn2vsu1" />
-                  <scoreDef xml:id="dsfbhdfg72" keysig="2s"/>
                   <measure xml:id="p1lz6mo2" n="134" facs="#zone_a8604a437f8847849e">
                      <staff xml:id="sdfhb73" n="1">
                         <layer xml:id="sdfjg7h2" n="1">
@@ -15926,7 +15821,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="otjyy2e" />
-                  <scoreDef xml:id="bdgt3" keysig="2s"/>
                   <measure xml:id="elzcy6s" n="139" facs="#zone_3978ae9cd9ee4a1fa3">
                      <staff xml:id="bsvcf34" n="1">
                         <layer xml:id="bsdv523g" n="1">
@@ -16385,75 +16279,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="h1oqiwqa" n="11" facs="#surface_1a3cdd8dd13e" />
-                  <scoreDef xml:id="pg41_f1x1wlu9">
-                     <staffGrp xml:id="pg41_i1h5ld8w">
-                        <staffGrp xml:id="pg41_jsdu3" symbol="bracket">
-                           <staffGrp xml:id="pg41_P1" bar.thru="true">
-                              <grpSym xml:id="pg41_j13762yo" symbol="brace" />
-                              <instrDef xml:id="pg41_n962ar8" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg41_p12njn4e" n="1" lines="5">
-                                 <clef xml:id="pg41_wzh40qc" shape="G" line="2" />
-                                 <keySig xml:id="pg41_x1gog0nx" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg41_z1lbcbyl" n="2" lines="5">
-                                 <clef xml:id="pg41_gy9w35f" shape="G" line="2" />
-                                 <keySig xml:id="pg41_h8t57j5" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg41_P2" n="3" lines="5">
-                              <instrDef xml:id="pg41_j1jo8mqo" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg41_skpp5s0" shape="G" line="2" />
-                              <keySig xml:id="pg41_tepcfyu" sig="2s" />
-                           </staffDef>
-                           <staffGrp xml:id="pg41_P3" bar.thru="true">
-                              <grpSym xml:id="pg41_n13xw8j1" symbol="brace" />
-                              <instrDef xml:id="pg41_ry1wd8v" midi.channel="4" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg41_ta5memb" n="4" lines="5">
-                                 <clef xml:id="pg41_a1md438k" shape="G" line="2" />
-                                 <keySig xml:id="pg41_b1wpv1no" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg41_d1j0ewz0" n="5" lines="5">
-                                 <clef xml:id="pg41_k16uccyo" shape="G" line="2" />
-                                 <keySig xml:id="pg41_lswhzbu" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg41_P4" n="6" lines="5">
-                              <instrDef xml:id="pg41_y1un1uh7" midi.channel="12" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg41_h10xw1c1" shape="C" line="3" />
-                              <keySig xml:id="pg41_ipk4q8o" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg41_P5" n="7" lines="5">
-                              <instrDef xml:id="pg41_zyrido4" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg41_i15yes3d" shape="F" line="4" />
-                              <keySig xml:id="pg41_j7b5k8l" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg41_P6" bar.thru="true">
-                           <grpSym xml:id="pg41_idoys6o" symbol="brace" />
-                           <instrDef xml:id="pg41_mc5ofgq" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg41_ol66ov8" n="8" lines="5">
-                              <clef xml:id="pg41_v1tayf32" shape="G" line="2" />
-                              <keySig xml:id="pg41_w1q5u2od" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg41_yov5way" n="9" lines="5">
-                              <clef xml:id="pg41_fosgbk8" shape="F" line="4" />
-                              <keySig xml:id="pg41_gufjtwy" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg41_P7" bar.thru="true">
-                           <grpSym xml:id="pg41_jbntt2z" symbol="brace" />
-                           <instrDef xml:id="pg41_n1hfqexq" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg41_p1gha9ru" n="10" lines="5">
-                              <clef xml:id="pg41_w15a368n" shape="G" line="2" />
-                              <keySig xml:id="pg41_xfnd8rd" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg41_z1g20d2d" n="11" lines="5">
-                              <clef xml:id="pg41_g1h6v4ic" shape="G" line="2" />
-                              <keySig xml:id="pg41_h1yvfaww" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="k1vycj09" n="144" facs="#zone_a8d0c38dd96f42608b">
                      <staff xml:id="t78yrm0" n="1">
                         <layer xml:id="vkn4t8w" n="1">
@@ -16904,9 +16729,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="c1qg0l89" />
-                  <scoreDef xml:id="fkscm41">
-                     <keySig xml:id="g1rxzw6w" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="rnekqzk" n="149" facs="#zone_9234f729cdaf41db85">
                      <dir xml:id="bsb00023250_00041_facs_zones_jsu3" place="above" staff="2" tstamp="1">Oboi.</dir>
                      <dir xml:id="jsu3d" place="above" staff="7" tstamp="1">Bassi.</dir>
@@ -17413,7 +17235,6 @@
                      <slur xml:id="sy1brvm2" endid="#n9vr3v21" staff="5" startid="#p1ynn8i2" />
                   </measure>
                   <pb xml:id="b1dxtwcs" n="12" facs="#surface_f57ab9638c8b" />
-                  <scoreDef xml:id="asv634" keysig="2s"/>
                   <measure xml:id="e13xp7cn" n="154" facs="#zone_e66ed684b67545cb83">
                      <staff xml:id="nq0306r" n="1">
                         <layer xml:id="p1jmzpu5" n="1">
@@ -18218,7 +18039,6 @@
                      <slur xml:id="x1naojxw" startid="#w1atgiv7" endid="#zs326dd" />
                   </measure>
                   <sb xml:id="c1jv8y58" />
-                  <scoreDef xml:id="yxft534" keysig="2s"/>
                   <measure xml:id="r1wj2bo3" n="160" facs="#zone_19f0a0100e91404088">
                      <harm xml:id="jwmefw" staff="7" tstamp="1">
                         <fb>
@@ -18899,7 +18719,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="shg8b32" n="13" facs="#surface_362e23862505" />
-                  <scoreDef xml:id="edsx2" keysig="2s"/>
                   <measure xml:id="v11qzgw1" n="167" facs="#zone_6f198b4c76234b478b">
                      <staff xml:id="e10p4xrb" n="1">
                         <layer xml:id="g1nni6wl" n="1">
@@ -19666,7 +19485,6 @@
                   <scoreDef xml:id="z1ck3zmn">
                      <meterSig xml:id="apa74lh" count="4" sym="common" unit="4" />
                   </scoreDef>
-                  <scoreDef xml:id="sdfju" keysig="2s"/>
                   <measure xml:id="n1b72x5e" n="174" facs="#zone_340529fd90504fa084">
                      <harm xml:id="kdl3" staff="7" tstamp="2.5">
                         <fb>
@@ -20644,7 +20462,6 @@
                      <dynam xml:id="d0evgxd" staff="8" place="below" tstamp="4.5">(mf)</dynam>
                   </measure>
                   <pb xml:id="yb4ep5l" n="14" facs="#surface_619bfe048974" />
-                  <scoreDef xml:id="zdgt" keysig="2s"/>
                   <measure xml:id="q6m2e6j" n="178" facs="#zone_6c0531fa1da340c1a3">
                      <harm xml:id="lwek" staff="7" tstamp="1.5">
                         <fb>
@@ -21514,7 +21331,6 @@
                      <trill xml:id="pisendel.m181.st3.trill" staff="3" startid="#p1ueik9m" />
                   </measure>
                   <sb xml:id="lsgoyhu" />
-                  <scoreDef xml:id="avg3t" keysig="2s"/>
                   <measure xml:id="b1v4hxvl" n="182" facs="#zone_d0ef9849e472430c92">
                      <dir xml:id="mwejf" place="above" staff="11" tstamp="1">Cemb. II.</dir>
                      <harm xml:id="jerl" staff="7" tstamp="1">
@@ -22073,7 +21889,6 @@
                      <slur xml:id="s02vduc" endid="#m1iw3juc" staff="3" startid="#kr79zif" />
                   </measure>
                   <pb xml:id="mu08uz4" n="15" facs="#surface_528c651cce0a" />
-                  <scoreDef xml:id="sbvhdfz3" keysig="2s"/>
                   <measure xml:id="e14ib03z" n="185" facs="#zone_0e10759e31554bfaa8">
                      <staff xml:id="usdhbv" n="1">
                         <layer xml:id="isdj3" n="1">
@@ -22931,7 +22746,6 @@
                      <tie xml:id="teczw51" endid="#dyig5bh" staff="4" startid="#z1w0hj41" lform="dashed" />
                   </measure>
                   <sb xml:id="c1uzknab" />
-                  <scoreDef xml:id="sjiwe" keysig="2s"/>
                   <measure xml:id="s1hq3rao" n="189" facs="#zone_e22c7e6645be45029b">
                      <dir xml:id="kyd9f" place="above" staff="11" tstamp="1">Cemb. II.</dir>
                      <staff xml:id="kasjvne" n="1">
@@ -23619,7 +23433,6 @@
                      <dynam xml:id="d8aut5s2" staff="10" startid="#kwei73">p</dynam>
                   </measure>
                   <pb xml:id="vb4j97o" n="16" facs="#surface_6ed8a060025c" />
-                  <scoreDef xml:id="schdfz3" keysig="2s"/>
                   <measure xml:id="nc8xxeh" n="193" facs="#zone_1384ceba82d74a05a4">
                      <harm xml:id="jkdf034" staff="7" tstamp="4">
                         <fb>
@@ -24337,9 +24150,6 @@
                      <slur xml:id="saqe1ar1" endid="#jo0cu15" staff="3" startid="#f132721t" />
                   </measure>
                   <sb xml:id="y16p4nyd" />
-                  <scoreDef xml:id="a15cdz1l">
-                     <keySig xml:id="b1ine13h" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="o1weosu0" n="197" facs="#zone_6b521381cd724221aa">
                      <dir xml:id="nhdsdf" place="above" staff="9" tstamp="1">Cemb. I.</dir>
                      <dir xml:id="nhdsf" place="above" staff="11" tstamp="1">Cemb. II.</dir>
@@ -25438,93 +25248,6 @@
                   <pb xml:id="o1hp8kn0" n="17" facs="#surface_7ba6559021de" />
                   <scoreDef xml:id="pg47_m19ids8kxd">
                      <meterSig xml:id="pg47_meter" count="3" unit="8" />
-                     <staffGrp xml:id="pg47_p1jhdsjn7h">
-                        <staffGrp xml:id="pg47_jdsi" symbol="bracket">
-                           <staffGrp xml:id="pg47_P18" bar.thru="true">
-                              <grpSym xml:id="pg47_q1a451lo" symbol="brace" />
-                              <label xml:id="pg47_qpwc51h">Oboi.</label>
-                              <staffDef xml:id="pg47_P1" n="1" lines="5">
-                                 <instrDef xml:id="pg47_u1fe9s6e" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                                 <clef xml:id="pg47_dkc3vto" shape="G" line="2" />
-                                 <keySig xml:id="pg47_e7769vu" sig="2s" />
-                                 <meterSig xml:id="pg47_fy53bwl" count="3" unit="8" />
-                              </staffDef>
-                              <staffDef xml:id="pg47_P2" n="2" lines="5">
-                                 <instrDef xml:id="pg47_o1d9ux03" midi.channel="1" midi.instrnum="0" midi.volume="77%" />
-                                 <clef xml:id="pg47_x1rkewwg" shape="G" line="2" />
-                                 <keySig xml:id="pg47_ys13djn" sig="2s" />
-                                 <meterSig xml:id="pg47_z1a1sch5" count="3" unit="8" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg47_P3" n="3" lines="5">
-                              <label xml:id="pg47_a1seb6td">Violino concertato.</label>
-                              <instrDef xml:id="pg47_e19sdbst" midi.channel="2" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg47_n2xg1kq" shape="G" line="2" />
-                              <keySig xml:id="pg47_o6f2dre" sig="2s" />
-                              <meterSig xml:id="pg47_prmywmo" count="3" unit="8" />
-                           </staffDef>
-                           <staffGrp xml:id="pg47_P4" bar.thru="true">
-                              <grpSym xml:id="pg47_q1a45d1lo" symbol="brace" />
-                              <instrDef xml:id="pg47_utiosj2" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg47_w82c2ea" n="4" lines="5">
-                                 <label xml:id="pg47_q1xrhblm">Violino I.</label>
-                                 <clef xml:id="pg47_dlo4zir" shape="G" line="2" />
-                                 <keySig xml:id="pg47_e1i89rab" sig="2s" />
-                                 <meterSig xml:id="pg47_fbthlso" count="3" unit="8" />
-                              </staffDef>
-                              <staffDef xml:id="pg47_g8ox5lg" n="5" lines="5">
-                                 <label xml:id="pg47_q1xd4rhblm">Violino II.</label>
-                                 <clef xml:id="pg47_n1tfpcbf" shape="G" line="2" />
-                                 <keySig xml:id="pg47_o1myu858" sig="2s" />
-                                 <meterSig xml:id="pg47_p134il8y" count="3" unit="8" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg47_P5" n="6" lines="5">
-                              <label xml:id="pg47_gn09khq">Viola.</label>
-                              <instrDef xml:id="pg47_k1ishm70" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg47_trb61ol" shape="C" line="3" />
-                              <keySig xml:id="pg47_u12lks37" sig="2s" />
-                              <meterSig xml:id="pg47_vo5lwfk" count="3" unit="8" />
-                           </staffDef>
-                           <staffDef xml:id="pg47_P6" n="7" lines="5">
-                              <label xml:id="pg47_st94vdq">Bassi e Fagotti.</label>
-                              <instrDef xml:id="pg47_w38qqp4" midi.channel="6" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg47_f1c7b4ng" shape="F" line="4" />
-                              <keySig xml:id="pg47_g14noyzd" sig="2s" />
-                              <meterSig xml:id="pg47_h1pvdihd" count="3" unit="8" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg47_P7" bar.thru="true">
-                           <grpSym xml:id="pg47_b1t7t0rx" symbol="brace" />
-                           <label xml:id="pg47_bvqgty4">Cembalo I.</label>
-                           <instrDef xml:id="pg47_flg7fm2" midi.channel="7" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg47_hrn8sdh" n="8" lines="5">
-                              <clef xml:id="pg47_offuj2z" shape="G" line="2" />
-                              <keySig xml:id="pg47_p1sp9e9r" sig="2s" />
-                              <meterSig xml:id="pg47_q11xu413" count="3" unit="8" />
-                           </staffDef>
-                           <staffDef xml:id="pg47_r1kp9xk1" n="9" lines="5">
-                              <clef xml:id="pg47_y1gwtzbc" shape="F" line="4" />
-                              <keySig xml:id="pg47_z15txduc" sig="2s" />
-                              <meterSig xml:id="pg47_az5603c" count="3" unit="8" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg47_P8" bar.thru="true">
-                           <grpSym xml:id="pg47_p16h1xke" symbol="brace" />
-                           <label xml:id="pg47_p3sh2ng">Cembalo II.</label>
-                           <instrDef xml:id="pg47_tey05ep" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg47_vs2ppsj" n="10" lines="5">
-                              <clef xml:id="pg47_cwpf3bq" shape="G" line="2" />
-                              <keySig xml:id="pg47_d1ezx34l" sig="2s" />
-                              <meterSig xml:id="pg47_est3fhp" count="3" unit="8" />
-                           </staffDef>
-                           <staffDef xml:id="pg47_fychd8u" n="11" lines="5">
-                              <clef xml:id="pg47_mz0y18h" shape="F" line="4" />
-                              <keySig xml:id="pg47_nwagz3s" sig="2s" />
-                              <meterSig xml:id="pg47_o13ndftg" count="3" unit="8" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
                   </scoreDef>
                   <measure xml:id="g1cpd9t" n="202" facs="#zone_094172baaec048bdb6">
                      <staff xml:id="p1ph4eoy" n="1">
@@ -28348,9 +28071,6 @@
                      <tie xml:id="u4n2v8o" startid="#t1c2gy3q" endid="#v9s3y1o" />
                   </measure>
                   <sb xml:id="o1q4z1d9" />
-                  <scoreDef xml:id="p1auybkh">
-                     <keySig xml:id="q1yq8hw6" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="d1qt242i" n="229" facs="#zone_dbff905a6c804506a0">
                      <staff xml:id="mey9m8p" n="1">
                         <layer xml:id="t1mg0my7" n="1">
@@ -29607,7 +29327,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="g1x2uwcv" n="19" facs="#surface_a3693905114f" />
-                  <scoreDef xml:id="sdftgxcv" keysig="2s"/>
                   <measure xml:id="yujcxsa" n="240" facs="#zone_ef1d14ee10f0484d90">
                      <dir xml:id="nhdfersf" place="above" staff="3" tstamp="1">Viol. conc.</dir>
                      <dir xml:id="nhdsdedsf" place="above" staff="11" tstamp="1">Cemb. II.</dir>
@@ -30253,7 +29972,6 @@
                      <slur xml:id="o2g4fzu" startid="#m1jxfruv" endid="#q7y4xkq" />
                   </measure>
                   <sb xml:id="c1bg1v34" />
-                  <scoreDef xml:id="yxczwe" keysig="2s"/>
                   <measure xml:id="sagkomi" n="248" facs="#zone_7228d8227d2147ca88">
                      <staff xml:id="ksdfjn34" n="1">
                         <layer xml:id="pasdlm3456" n="1">
@@ -30835,7 +30553,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="e1we27g4" />
-                  <scoreDef xml:id="asdliue" keysig="2s"/>
                   <measure xml:id="ubatvkw" n="254" facs="#zone_b60fc009a1e24ffa95">
                      <staff xml:id="yxvh6485" n="1">
                         <layer xml:id="pslvmew" n="1">
@@ -31484,7 +31201,6 @@
                      <dynam xml:id="dpzxbfq1" staff="10" startid="#ysax8le">(pp)</dynam>
                   </measure>
                   <pb xml:id="f1qula0v" n="20" facs="#surface_d4b44bffb8aa" />
-                  <scoreDef xml:id="sdfuh345" keysig="2s"/>
                   <measure xml:id="x11bwgo" n="261" facs="#zone_d0b84c5735fa47b895">
                      <staff xml:id="ayxc63t4" n="1">
                         <layer xml:id="asdvh34" n="1">
@@ -32035,7 +31751,6 @@
                      <dynam xml:id="dqbsfp51" staff="10" startid="#vill5p0">(pp)</dynam>
                   </measure>
                   <sb xml:id="imgdesk" />
-                  <scoreDef xml:id="ashvz7346" keysig="2s"/>
                   <measure xml:id="y17hhm5q" n="267" facs="#zone_dd88dd177dbf438db6">
                      <staff xml:id="asdkvn45834" n="1">
                         <layer xml:id="akcnd623u" n="1">
@@ -32706,7 +32421,6 @@
                      <dynam xml:id="ddj226w2" staff="10" startid="#wq3fg7s">(p)</dynam>
                   </measure>
                   <pb xml:id="g1279iyb" n="21" facs="#surface_f7ba166a5082" />
-                  <scoreDef xml:id="jdsfhzer" keysig="2s"/>
                   <measure xml:id="yqstdbm" n="274" facs="#zone_2f06af05b43f4d5882">
                      <staff xml:id="jsbg6534" n="1">
                         <layer xml:id="jhbvcgtr" n="1">
@@ -33633,7 +33347,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="y1nl2ce7" />
-                  <scoreDef xml:id="ajvue7435" keysig="2s"/>
                   <measure xml:id="o582llp" n="283" facs="#zone_640c61cb65bb4c7e8b">
                      <staff xml:id="kamb76" n="1">
                         <layer xml:id="oanb63" n="1">
@@ -34575,62 +34288,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="pbyzfi3bw" n="22" facs="#surface_3c56c2f9ea63" />
-                  <scoreDef xml:id="pg52_m1scfwa0">
-                     <staffGrp xml:id="pg52_o1mady2x">
-                        <staffGrp xml:id="pg52_ndsfhew" symbol="bracket">
-                           <staffDef xml:id="pg52_P1" n="1" lines="5">
-                              <clef xml:id="pg52_zdfb76z" shape="G" line="2" />
-                              <keySig xml:id="pg52_a18fu4cc" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P2" n="2" lines="5">
-                              <clef xml:id="pg52_z1qsdmz9" shape="G" line="2" />
-                              <keySig xml:id="pg52_alqanp1" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P3" n="3" lines="5">
-                              <clef xml:id="pg52_unisbww" shape="G" line="2" />
-                              <keySig xml:id="pg52_v98l25i" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P4" n="4" lines="5">
-                              <clef xml:id="pg52_d15h2hue" shape="G" line="2" />
-                              <keySig xml:id="pg52_e1o64200" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P5" n="5" lines="5">
-                              <clef xml:id="pg52_me83zco" shape="G" line="2" />
-                              <keySig xml:id="pg52_n1o3a5gx" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P6" n="6" lines="5">
-                              <clef xml:id="pg52_qe0cq62" shape="C" line="3" />
-                              <keySig xml:id="pg52_rmhnoj6" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_P7" n="7" lines="5">
-                              <clef xml:id="pg52_l4j1vvm" shape="F" line="4" />
-                              <keySig xml:id="pg52_m5fhaam" mode="major" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg52_P8" bar.thru="true">
-                           <grpSym xml:id="pg52_w167gcle" symbol="brace" />
-                           <staffDef xml:id="pg52_cj40j03" n="8" lines="5">
-                              <clef xml:id="pg52_je8l4gf" shape="G" line="2" />
-                              <keySig xml:id="pg52_kq2rqqy" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_m1tqdghb" n="9" lines="5">
-                              <clef xml:id="pg52_t15j311p" shape="F" line="4" />
-                              <keySig xml:id="pg52_u1558bvp" mode="major" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg52_P9" bar.thru="true">
-                           <grpSym xml:id="pg52_d61hpsf" symbol="brace" />
-                           <staffDef xml:id="pg52_jbszto4" n="10" lines="5">
-                              <clef xml:id="pg52_q1q9syih" shape="G" line="2" />
-                              <keySig xml:id="pg52_r1j8etid" mode="major" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg52_tvfgmkt" n="11" lines="5">
-                              <clef xml:id="pg52_arsii5f" shape="F" line="4" />
-                              <keySig xml:id="pg52_b2qdzt9" mode="major" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="cnglg9z" n="292" facs="#zone_f8db329a324c44a4a1">
                      <staff xml:id="l1nyq2pi" n="1">
                         <layer xml:id="mvl5xhz" n="1">
@@ -35136,7 +34793,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <scoreDef xml:id="mgx731v" />
                   <measure xml:id="c1tvjodc" n="297" facs="#zone_a66540a9b69649a199">
                      <staff xml:id="lw3z0df" n="1">
                         <layer xml:id="n12eeekw" n="1">
@@ -35739,7 +35395,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <scoreDef xml:id="fuiargw" />
                   <measure xml:id="v1ertkou" n="302" facs="#zone_adfe4e9ea98347379b">
                      <staff xml:id="e13ge0zk" n="1">
                         <layer xml:id="g1cyx9ib" n="1">
@@ -45579,74 +45234,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="e1nvtgq8" n="28" facs="#surface_be447403b358" />
-                  <scoreDef xml:id="pg58_cpiewuf">
-                     <staffGrp xml:id="pg58_fem91gw">
-                        <staffGrp xml:id="pg58_ndk34" symbol="bracket">
-                           <staffGrp xml:id="pg58_P1" bar.thru="true">
-                              <grpSym xml:id="pg58_g8hksf" symbol="brace" />
-                              <instrDef xml:id="pg58_k30czxw" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg58_m1yndn9u" n="1" lines="5">
-                                 <clef xml:id="pg58_t1nsdu9u" shape="G" line="2" />
-                                 <keySig xml:id="pg58_ucihgco" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg58_w1roc223" n="2" lines="5">
-                                 <clef xml:id="pg58_de4lm6c" shape="G" line="2" />
-                                 <keySig xml:id="pg58_e12y8igp" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg58_P2" n="3" lines="5">
-                              <instrDef xml:id="pg58_b195z1e4" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg58_k57rnmf" shape="G" line="2" />
-                              <keySig xml:id="pg58_l1vtrsuf" sig="2s" />
-                           </staffDef>
-                           <staffGrp xml:id="pg58_P3" bar.thru="true">
-                              <grpSym xml:id="pg58_p198bzx3" symbol="brace" />
-                              <instrDef xml:id="pg58_t1s5sg6h" midi.channel="12" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg58_v121evk4" n="4" lines="5">
-                                 <clef xml:id="pg58_czdyzlc" shape="G" line="2" />
-                                 <keySig xml:id="pg58_d11fo3wy" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg58_f1ak46x6" n="5" lines="5">
-                                 <clef xml:id="pg58_mluecp4" shape="G" line="2" />
-                                 <keySig xml:id="pg58_n1slmh5c" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg58_wdml5wi" n="6" lines="5">
-                              <instrDef xml:id="pg58_uv4cqwz" midi.channel="15" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg58_d1h7sssi" shape="C" line="3" />
-                              <keySig xml:id="pg58_e1q9bxr8" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg58_g12i254" n="7" lines="5">
-                              <clef xml:id="pg58_nceyd3b" shape="F" line="4" />
-                              <keySig xml:id="pg58_o1tzdl6v" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg58_P5" bar.thru="true">
-                           <grpSym xml:id="pg58_b1ngw1te" symbol="brace" />
-                           <instrDef xml:id="pg58_f1iwbhzg" midi.channel="12" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg58_h11c0vr3" n="8" lines="5">
-                              <clef xml:id="pg58_o1b4kntu" shape="G" line="2" />
-                              <keySig xml:id="pg58_p1g2v4p9" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg58_r1nsad8e" n="9" lines="5">
-                              <clef xml:id="pg58_y153kyjr" shape="F" line="4" />
-                              <keySig xml:id="pg58_zzlk32b" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg58_P6" bar.thru="true">
-                           <grpSym xml:id="pg58_q1even50" symbol="brace" />
-                           <instrDef xml:id="pg58_ucufn4r" midi.channel="2" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg58_w1ba5xzt" n="10" lines="5">
-                              <clef xml:id="pg58_dhwkces" shape="G" line="2" />
-                              <keySig xml:id="pg58_en9vsw6" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg58_g1sza8d0" n="11" lines="5">
-                              <clef xml:id="pg58_n1atk1st" shape="F" line="4" />
-                              <keySig xml:id="pg58_o1xnxejj" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="h1lqn39o" n="401" facs="#zone_32d987b2dc9e4c96b8">
                      <staff xml:id="qk3m17s" n="1">
                         <layer xml:id="s1oysoxo" n="1">
@@ -46346,9 +45933,6 @@
                      <dynam xml:id="ho4vx5m" place="below" staff="10" tstamp="1" val="61" vgrp="793">(p)</dynam>
                   </measure>
                   <sb xml:id="z8kgnmf" />
-                  <scoreDef xml:id="cp8dimm">
-                     <keySig xml:id="dze354h" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="o12vaaty" n="409" facs="#zone_a11a149d7e2b4f1196">
                      <staff xml:id="x1q2u9ja" n="1">
                         <layer xml:id="emq4lod" n="1">
@@ -47228,7 +46812,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="p1wyjggn" n="29" facs="#surface_1f05318c5518" />
-                  <scoreDef xml:id="szvtge43" keysig="2s"/>
                   <measure xml:id="sxvh5vg" n="418" facs="#zone_e6e8fe8623f744a8a5">
                      <staff xml:id="b1q1apbd" n="1">
                         <layer xml:id="dantamo" n="1">
@@ -48030,7 +47613,6 @@
                      <dynam xml:id="cru1gj1" place="below" staff="7" tstamp="1" val="90" vgrp="793">f</dynam>
                   </measure>
                   <sb xml:id="f1np3tbb" />
-                  <scoreDef xml:id="zdftvh34d" keysig="2s"/>
                   <measure xml:id="u1ajwhtw" n="426" facs="#zone_9f55b3c9aa834953b2">
                      <dir xml:id="bdfg" place="above" staff="3" tstamp="1">Viol. conc.</dir>
                      <dir xml:id="jjsdfk" place="above" staff="11" tstamp="1">Cemb. II.</dir>
@@ -48702,7 +48284,6 @@
                      <dynam xml:id="dj7yhrr1" staff="6" startid="#d1i6v8bc">f</dynam>
                   </measure>
                   <pb xml:id="h17muybl" n="30" facs="#surface_54ecb0e2c692" />
-                  <scoreDef xml:id="dfvu348df0" keysig="2s"/>
                   <measure xml:id="z144favu" n="433" facs="#zone_4289abce94504550bc">
                      <staff xml:id="dfzvt34idfk" n="1">
                         <layer xml:id="dfzvt347di" n="1">
@@ -49147,7 +48728,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="y1k1xgqc" />
-                  <scoreDef xml:id="udzher" keysig="2s"/>
                   <measure xml:id="ocr3721" n="438" facs="#zone_6b4cc19911aa497e94">
                      <staff xml:id="udfzvh734" n="1">
                         <layer xml:id="idfuvh323" n="1">
@@ -49597,7 +49177,6 @@
                      <tie xml:id="e1dbiwcg" startid="#d29kt60" endid="#fvsh6zv" />
                   </measure>
                   <sb xml:id="u8upshy" />
-                  <scoreDef xml:id="dfzv6734" keysig="2s"/>
                   <measure xml:id="kmkvnox" n="443" facs="#zone_44f455f4dd544909b7">
                      <staff xml:id="idfu74j" n="1">
                         <layer xml:id="idfuz4" n="1">
@@ -50093,74 +49672,6 @@
                      <tie xml:id="pisendel.m447.st6.tie" staff="6" startid="#i1bmqey0" endid="#lgrnsn0" />
                   </measure>
                   <pb xml:id="mhm0z9r" n="31" facs="#surface_b054c9972e65" />
-                  <scoreDef xml:id="pg61_k634lj5">
-                     <staffGrp xml:id="pg61_nifmh70">
-                        <staffGrp xml:id="pg61_ndsfbew" symbol="bracket">
-                           <staffGrp xml:id="pg61_P1" bar.thru="true">
-                              <grpSym xml:id="pg61_ouwyqk4" symbol="brace" />
-                              <instrDef xml:id="pg61_s117m1v2" midi.channel="0" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg61_u15j9szl" n="1" lines="5">
-                                 <clef xml:id="pg61_b1cv79e9" shape="G" line="2" />
-                                 <keySig xml:id="pg61_c1dld985" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg61_e6znuff" n="2" lines="5">
-                                 <clef xml:id="pg61_l1lei7ux" shape="G" line="2" />
-                                 <keySig xml:id="pg61_m14zfsxm" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg61_P2" n="3" lines="5">
-                              <instrDef xml:id="pg61_gwfov7n" midi.channel="2" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg61_plbonti" shape="G" line="2" />
-                              <keySig xml:id="pg61_q1au7u5o" sig="2s" />
-                           </staffDef>
-                           <staffGrp xml:id="pg61_P3" bar.thru="true">
-                              <grpSym xml:id="pg61_nx6qz7n" symbol="brace" />
-                              <instrDef xml:id="pg61_r1pfyfl0" midi.channel="3" midi.instrnum="0" midi.volume="77%" />
-                              <staffDef xml:id="pg61_tu9dvfq" n="4" lines="5">
-                                 <clef xml:id="pg61_amqx55i" shape="G" line="2" />
-                                 <keySig xml:id="pg61_b1uu75vs" sig="2s" />
-                              </staffDef>
-                              <staffDef xml:id="pg61_d1vk6rf3" n="5" lines="5">
-                                 <clef xml:id="pg61_ke1aiv" shape="G" line="2" />
-                                 <keySig xml:id="pg61_lkyjdkx" sig="2s" />
-                              </staffDef>
-                           </staffGrp>
-                           <staffDef xml:id="pg61_kk1e104" n="6" lines="5">
-                              <instrDef xml:id="pg61_i1b51lpz" midi.channel="5" midi.instrnum="0" midi.volume="77%" />
-                              <clef xml:id="pg61_rmc7u9d" shape="C" line="3" />
-                              <keySig xml:id="pg61_sd2acsh" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg61_u52f0p5" n="7" lines="5">
-                              <clef xml:id="pg61_b179b43o" shape="F" line="4" />
-                              <keySig xml:id="pg61_c1ksrc5z" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg61_P5" bar.thru="true">
-                           <grpSym xml:id="pg61_y1n9ujz2" symbol="brace" />
-                           <instrDef xml:id="pg61_c6dbfbc" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg61_e18sp6ro" n="8" lines="5">
-                              <clef xml:id="pg61_l8x51up" shape="G" line="2" />
-                              <keySig xml:id="pg61_mhchyv9" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg61_obaxjd4" n="9" lines="5">
-                              <clef xml:id="pg61_vos0olc" shape="F" line="4" />
-                              <keySig xml:id="pg61_wo967g0" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                        <staffGrp xml:id="pg61_P6" bar.thru="true">
-                           <grpSym xml:id="pg61_r17lm6fz" symbol="brace" />
-                           <instrDef xml:id="pg61_v1qwzrjv" midi.channel="11" midi.instrnum="0" midi.volume="77%" />
-                           <staffDef xml:id="pg61_x1qv7uio" n="10" lines="5">
-                              <clef xml:id="pg61_e1ulcaer" shape="G" line="2" />
-                              <keySig xml:id="pg61_fzdkvv6" sig="2s" />
-                           </staffDef>
-                           <staffDef xml:id="pg61_hazy1fy" n="11" lines="5">
-                              <clef xml:id="pg61_o1ca3mgk" shape="G" line="2" />
-                              <keySig xml:id="pg61_p1f1qo6v" sig="2s" />
-                           </staffDef>
-                        </staffGrp>
-                     </staffGrp>
-                  </scoreDef>
                   <measure xml:id="peywma9" n="448" facs="#zone_70d144cfed42434d92">
                      <staff xml:id="y1nhqot8" n="1">
                         <layer xml:id="axod92w" n="1">
@@ -50736,9 +50247,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="qcixwta" />
-                  <scoreDef xml:id="tptgio9">
-                     <keySig xml:id="u307bke" sig="2s" />
-                  </scoreDef>
                   <measure xml:id="fcr231j" n="455" facs="#zone_5e921e96a573497789">
                      <staff xml:id="o1npuzgg" n="1">
                         <layer xml:id="vd55puy" n="1">
@@ -51666,7 +51174,6 @@
                      </staff>
                   </measure>
                   <pb xml:id="t68n79z" n="32" facs="#surface_83076b0ba1bc" />
-                  <scoreDef xml:id="jcvuzre" keysig="2s"/>
                   <measure xml:id="w15df0f2" n="463" facs="#zone_08644fb552e24af588">
                      <staff xml:id="fyjefcb" n="1">
                         <layer xml:id="h2joutu" n="1">
@@ -52645,7 +52152,6 @@
                      </staff>
                   </measure>
                   <sb xml:id="s99xuo6" />
-                  <scoreDef xml:id="dfjk3467" keysig="2s"/>
                   <measure xml:id="hu0q6en" n="472" facs="#zone_a666c2ef53c8425c86">
                      <staff xml:id="q3ms2zs" n="1">
                         <layer xml:id="tdee2t2" n="1">

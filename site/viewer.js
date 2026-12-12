@@ -24,6 +24,7 @@ const SETTINGS = { markNotes: 'ddt-29-30-mark-notes', measureBoxes: 'ddt-29-30-m
 const STATUS_HINT = document.getElementById('status').textContent;
 const XML_NS = 'http://www.w3.org/XML/1998/namespace';
 const SVG_NS = 'http://www.w3.org/2000/svg';
+const MEI_NS = 'http://www.music-encoding.org/ns/mei';
 
 const $ = (id) => document.getElementById(id);
 const xmlId = (el) => el.getAttributeNS(XML_NS, 'id');
@@ -82,6 +83,93 @@ function enclosingMeasure(el) {
     if (node.localName === 'measure') return xmlId(node);
   }
   return null;
+}
+
+// DdT orchestral scores encode staves omitted from a printed system with
+// <mSpace/> (keeping every declared staff in every measure for validation),
+// whereas printed whole-measure rests use <mRest/>. Verovio's condense:'auto'
+// hides both identically. When a work contains whole-system <mSpace/> staves,
+// clone the MEI for Verovio rendering and pin any whole-system rest-only staff
+// with an invisible extra-layer <note visible="false"/> so only the unprinted
+// <mSpace/> staves condense.
+function prepareRenderMei(doc, serialized) {
+  const collectSystems = (root) => {
+    const systems = [];
+    for (const section of root.getElementsByTagName('section')) {
+      let cur = [];
+      for (const child of section.children) {
+        if (child.localName === 'pb' || child.localName === 'sb') {
+          if (cur.length) systems.push(cur);
+          cur = [];
+        } else if (child.localName === 'measure') {
+          cur.push(child);
+        }
+      }
+      if (cur.length) systems.push(cur);
+    }
+    return systems;
+  };
+  const staffNumbers = (measures) => {
+    const nums = new Set();
+    for (const m of measures) {
+      for (const ch of m.children) if (ch.localName === 'staff') nums.add(ch.getAttribute('n'));
+    }
+    return nums;
+  };
+  const staffKind = (measures, staffN) => {
+    let seen = false;
+    let hasMSpace = false;
+    let hasRest = false;
+    let hasOther = false;
+    for (const m of measures) {
+      for (const st of m.children) {
+        if (st.localName !== 'staff' || st.getAttribute('n') !== staffN) continue;
+        seen = true;
+        for (const layer of st.children) {
+          if (layer.localName !== 'layer') continue;
+          for (const el of layer.children) {
+            if (el.localName === 'mSpace') hasMSpace = true;
+            else if (el.localName === 'mRest' || el.localName === 'rest') hasRest = true;
+            else if (el.localName !== 'space') hasOther = true;
+          }
+        }
+      }
+    }
+    if (!seen || hasOther) return 'music';
+    if (hasMSpace && !hasRest) return 'mspace';
+    if (hasRest) return 'rest';
+    return 'music';
+  };
+
+  const hasCondensed = collectSystems(doc).some((measures) =>
+    [...staffNumbers(measures)].some((n) => staffKind(measures, n) === 'mspace'));
+  if (!hasCondensed) return { condense: false, renderText: serialized };
+
+  const renderDoc = doc.cloneNode(true);
+  const ns = renderDoc.documentElement.namespaceURI || MEI_NS;
+  for (const measures of collectSystems(renderDoc)) {
+    for (const n of staffNumbers(measures)) {
+      if (staffKind(measures, n) !== 'rest') continue;
+      // Prefer a measure whose staff carries <mRest/> (zero vertical shift).
+      const staves = measures
+        .map((m) => [...m.children].find((c) => c.localName === 'staff' && c.getAttribute('n') === n))
+        .filter(Boolean);
+      const target = staves.find((st) =>
+        [...st.children].some((l) => l.localName === 'layer' && [...l.children].some((e) => e.localName === 'mRest')))
+        || staves[0];
+      if (!target) continue;
+      const maxLayer = [...target.children]
+        .filter((c) => c.localName === 'layer')
+        .reduce((max, l) => Math.max(max, Number(l.getAttribute('n')) || 0), 0);
+      const layer = renderDoc.createElementNS(ns, 'layer');
+      layer.setAttribute('n', String(Math.max(maxLayer + 1, 99)));
+      const note = renderDoc.createElementNS(ns, 'note');
+      note.setAttribute('visible', 'false');
+      layer.append(note);
+      target.append(layer);
+    }
+  }
+  return { condense: true, renderText: new XMLSerializer().serializeToString(renderDoc) };
 }
 
 function readModel(work, text) {
@@ -146,6 +234,7 @@ function readModel(work, text) {
   });
 
   model.text = new XMLSerializer().serializeToString(doc);
+  Object.assign(model, prepareRenderMei(doc, model.text));
   return model;
 }
 
@@ -212,7 +301,12 @@ async function showWork(id) {
   scoreMessage(`Loading ${work.label}…`);
   const model = await getModel(work);
   if (token !== workToken) return;
-  if (!toolkit.loadData(model.text)) throw new Error(`Verovio could not load ${work.label}.`);
+  toolkit.setOptions({
+    ...VEROVIO_OPTIONS,
+    condense: model.condense ? 'auto' : 'none',
+    condenseFirstPage: model.condense,
+  });
+  if (!toolkit.loadData(model.renderText)) throw new Error(`Verovio could not load ${work.label}.`);
   model.pageCount = toolkit.getPageCount();
   Object.assign(state, { work, model, pinned: null, annot: null });
   showWorkInfo(work, model);
