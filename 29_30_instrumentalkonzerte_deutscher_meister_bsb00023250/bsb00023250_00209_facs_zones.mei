@@ -110,16 +110,19 @@
                            <keySig xml:id="u170qx5q" sig="1f" />
                         </staffDef>
                      </staffGrp>
-                     <staffDef xml:id="P8" n="12" lines="5" ppq="4">
-                        <instrDef xml:id="c6y9i9g" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="ljru7rr" shape="G" line="2" />
-                        <keySig xml:id="m13vydzj" sig="1f" />
-                     </staffDef>
-                     <staffDef xml:id="P9" n="13" lines="5" ppq="4">
-                        <instrDef xml:id="f1opu9z2" midi.channel="14" midi.instrnum="0" midi.volume="77%" />
-                        <clef xml:id="o1rsxrw0" shape="F" line="4" />
-                        <keySig xml:id="pb3oozz" sig="1f" />
-                     </staffDef>
+                     <staffGrp xml:id="lldfk9eer" bar.thru="true">
+                        <grpSym xml:id="oodkj8ew" symbol="brace"/>
+                        <staffDef xml:id="P8" n="12" lines="5" ppq="4">
+                           <instrDef xml:id="c6y9i9g" midi.channel="13" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="ljru7rr" shape="G" line="2" />
+                           <keySig xml:id="m13vydzj" sig="1f" />
+                        </staffDef>
+                        <staffDef xml:id="P9" n="13" lines="5" ppq="4">
+                           <instrDef xml:id="f1opu9z2" midi.channel="14" midi.instrnum="0" midi.volume="77%" />
+                           <clef xml:id="o1rsxrw0" shape="F" line="4" />
+                           <keySig xml:id="pb3oozz" sig="1f" />
+                        </staffDef>
+                     </staffGrp>
                      <staffGrp xml:id="P10" bar.thru="true">
                         <grpSym xml:id="ebkgcky" symbol="brace" />
                         <instrDef xml:id="i15a5p54" midi.channel="15" midi.instrnum="0" midi.volume="77%" />
@@ -640,32 +643,32 @@
                   <measure xml:id="q12z422f" n="5" facs="#zone_80e64f1aab58477db3">
                      <staff xml:id="zg1f05o" n="1">
                         <layer xml:id="b1lmc5dc" n="1">
-                           <mSpace xml:id="dkoqhpj" />
+                           <mRest xml:id="dkoqhpj" />
                         </layer>
                      </staff>
                      <staff xml:id="a1gp2xq" n="2">
-                        <layer xml:id="e1dcf0rl" n="5">
-                           <mSpace xml:id="g1qcs8ua" />
+                        <layer xml:id="e1dcf0rl" n="1">
+                           <mRest xml:id="g1qcs8ua" />
                         </layer>
                      </staff>
                      <staff xml:id="hlwonsd" n="3">
                         <layer xml:id="jmratjr" n="1">
-                           <mSpace xml:id="l181slat" />
+                           <mRest xml:id="l181slat" />
                         </layer>
                      </staff>
                      <staff xml:id="i13yllwv" n="4">
-                        <layer xml:id="mx8ipy1" n="5">
-                           <mSpace xml:id="o1uh0axo" />
+                        <layer xml:id="mx8ipy1" n="1">
+                           <mRest xml:id="o1uh0axo" />
                         </layer>
                      </staff>
                      <staff xml:id="p1nxfjt4" n="5">
                         <layer xml:id="rm8g45n" n="1">
-                           <mSpace xml:id="t1g3p34u" />
+                           <mRest xml:id="t1g3p34u" />
                         </layer>
                      </staff>
                      <staff xml:id="q3q0of5" n="6">
-                        <layer xml:id="u1utvm8l" n="5">
-                           <mSpace xml:id="w17fhxj1" />
+                        <layer xml:id="u1utvm8l" n="1">
+                           <mRest xml:id="w17fhxj1" />
                         </layer>
                      </staff>
                      <staff xml:id="f156uvgr" n="7">
@@ -686,24 +689,22 @@
                               <note xml:id="u109lsmh" dur.ppq="1" dur="16" oct="5" pname="c" stem.dir="down" />
                               <note xml:id="v3a576f" dur.ppq="1" dur="16" oct="4" pname="a" stem.dir="down" />
                            </beam>
-                           <space xml:id="w1epkj1k" dur.ppq="4" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="zp9nxed" n="8">
                         <layer xml:id="bvvqcke" n="1">
+                           <note xml:id="kdforer" dur="4" oct="5" pname="c" stem.dir="down"/>
                            <rest xml:id="c1otvi1" dur.ppq="2" dur="8" />
                            <rest xml:id="didxw36" dur.ppq="4" dur="4" />
                            <rest xml:id="e1geacar" dur.ppq="2" dur="8" />
-                           <space xml:id="f1xlmar8" dur.ppq="8" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="a3q30zr" n="9">
-                        <layer xml:id="gr5d60z" n="5">
+                        <layer xml:id="gr5d60z" n="1">
                            <note xml:id="hlz0jbx" dur.ppq="4" dur="4" oct="4" pname="a" stem.dir="up" />
                            <rest xml:id="iccbsep" dur.ppq="2" dur="8" />
                            <rest xml:id="jvp08ko" dur.ppq="4" dur="4" />
                            <rest xml:id="k7yb5to" dur.ppq="2" dur="8" />
-                           <space xml:id="lr0dkpb" dur.ppq="4" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="zj6ssmh" n="10">
@@ -712,7 +713,6 @@
                            <rest xml:id="cxaua9g" dur.ppq="2" dur="8" />
                            <rest xml:id="df72vgt" dur.ppq="4" dur="4" />
                            <rest xml:id="e17rxws2" dur.ppq="2" dur="8" />
-                           <space xml:id="f1vl4egz" dur.ppq="4" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="r1gdm0ye" n="11">
@@ -721,17 +721,16 @@
                            <rest xml:id="ukzbmdo" dur.ppq="2" dur="8" />
                            <rest xml:id="v8kkzim" dur.ppq="4" dur="4" />
                            <rest xml:id="w1ypgy8d" dur.ppq="2" dur="8" />
-                           <space xml:id="xnakjv7" dur.ppq="4" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="x1ap3dh" n="12">
                         <layer xml:id="y1fe1ttc" n="1">
-                           <mSpace xml:id="a1gfcyqj" />
+                           <mRest xml:id="a1gfcyqj" />
                         </layer>
                      </staff>
                      <staff xml:id="a3fc97" n="13">
                         <layer xml:id="b1kdx664" n="1">
-                           <mSpace xml:id="d4gl9py" />
+                           <mRest xml:id="d4gl9py" />
                         </layer>
                      </staff>
                      <staff xml:id="spg7ytl" n="14">
@@ -743,18 +742,16 @@
                            <rest xml:id="ym62fjo" dur.ppq="2" dur="8" />
                            <rest xml:id="zfob5t9" dur.ppq="4" dur="4" />
                            <rest xml:id="acz3ovg" dur.ppq="2" dur="8" />
-                           <space xml:id="b1ot8wts" dur.ppq="4" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="tqfnk25" n="15">
-                        <layer xml:id="ce8l07e" n="5">
+                        <layer xml:id="ce8l07e" n="1">
+                           <note xml:id="kkdfo9erer" dur="4" oct="2" pname="a" stem.dir="up"/>
                            <rest xml:id="d1qx5zx3" dur.ppq="2" dur="8" />
                            <rest xml:id="egdhkg6" dur.ppq="4" dur="4" />
                            <rest xml:id="f1hm9glp" dur.ppq="2" dur="8" />
-                           <space xml:id="g11jxrq4" dur.ppq="8" dur="2" />
                         </layer>
                      </staff>
-                     <hairpin xml:id="k1jtzax0" staff="7" tstamp="1.5" tstamp2="0m+2.25" form="cres" place="below" vgrp="650" />
                   </measure>
                </section>
             </score>
