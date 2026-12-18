@@ -18,7 +18,7 @@
                <name xml:id="n1bieo">Verovio</name>
                <p xml:id="p10g66ln">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:35:30">
+            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:39:23">
                <name xml:id="na6pmg51">mei-friend</name>
                <p xml:id="phcqor91">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1017,37 +1017,39 @@
                   <measure xml:id="i1ffuuoe" n="14" facs="#zone_82d259a982f2408884">
                      <staff xml:id="rfc1klz" n="1">
                         <layer xml:id="te1ghp8" n="1">
-                           <mSpace xml:id="v1tk0jqd" />
+                           <mRest xml:id="v1tk0jqd" />
                         </layer>
                      </staff>
                      <staff xml:id="s1a5hqpl" n="2">
                         <layer xml:id="w83dd85" n="5">
-                           <mSpace xml:id="y2wdc45" />
+                           <mRest xml:id="y2wdc45" />
                         </layer>
                      </staff>
                      <staff xml:id="x1bor260" n="3">
                         <layer xml:id="yir9mvi" n="1">
-                           <mSpace xml:id="ak7cjnj" />
+                           <mRest xml:id="ak7cjnj" />
                         </layer>
                      </staff>
                      <staff xml:id="s1sfzp7v" n="4">
                         <layer xml:id="t1waa4sg" n="1">
-                           <mSpace xml:id="vrr9zkz" />
+                           <mRest xml:id="vrr9zkz" />
                         </layer>
                      </staff>
                      <staff xml:id="kzciqv3" n="5">
                         <layer xml:id="mr89es7" n="1">
-                           <note xml:id="nnob8qt" dur.ppq="1" dur="16" oct="5" pname="f" stem.dir="up" />
                            <beam xml:id="oezcoge">
-                              <note xml:id="p1d0eohe" dur.ppq="1" dur="16" oct="5" pname="e" stem.dir="up" />
+                              <note xml:id="p1d0eohe" dur="16" dur.ppq="1" oct="5" pname="f" stem.dir="up"/>
+                              <note xml:id="n95l0zr1" dur="16" oct="5" pname="e" stem.dir="up"/>
                               <note xml:id="q1wste20" dur.ppq="1" dur="16" oct="5" pname="f" stem.dir="up" />
                               <note xml:id="rg99zdn" dur.ppq="1" dur="16" oct="5" pname="a" stem.dir="up" />
                            </beam>
                            <note xml:id="s2uli0i" dur.ppq="2" dur="8" oct="6" pname="d" stem.dir="up" />
-                           <space xml:id="tpwq4y4" dots="1" dur.ppq="10" dur="2" />
+                           <rest xml:id="rf7btdb1" dur="8" oloc="6" ploc="d"/>
                         </layer>
                         <layer xml:id="u10dzorq" n="2">
-                           <note xml:id="v1c07qon" dur.ppq="8" dur="2" oct="4" pname="d" stem.dir="down" />
+                           <bTrem unitdur="8">
+                           	<note xml:id="v1c07qon" dur.ppq="8" dur="2" oct="4" pname="d" stem.dir="down" />
+                           </bTrem>
                         </layer>
                      </staff>
                      <staff xml:id="lb9rvak" n="6">
@@ -1057,14 +1059,15 @@
                      </staff>
                      <staff xml:id="c9md5x4" n="7">
                         <layer xml:id="e1gnf723" n="1">
-                           <mSpace xml:id="gzaqg50" />
+                           <mRest xml:id="gzaqg50" />
                         </layer>
                      </staff>
                      <staff xml:id="dpcouz6" n="8">
                         <layer xml:id="h1oel2u9" n="5">
-                           <mSpace xml:id="j12ckihl" />
+                           <mRest xml:id="j12ckihl" />
                         </layer>
                      </staff>
+                     <trill xml:id="tkjsf6u1" staff="5" startid="#p1d0eohe"/>
                   </measure>
                   <measure xml:id="zf7rg0b" n="15" facs="#zone_054d7079801d463fb3">
                      <staff xml:id="i1c4k7bu" n="1">
