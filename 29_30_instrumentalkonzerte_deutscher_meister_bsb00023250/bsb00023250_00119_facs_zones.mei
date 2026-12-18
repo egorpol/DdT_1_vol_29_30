@@ -18,7 +18,7 @@
                <name xml:id="n1bieo">Verovio</name>
                <p xml:id="p10g66ln">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:39:23">
+            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:47:38">
                <name xml:id="na6pmg51">mei-friend</name>
                <p xml:id="phcqor91">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1132,22 +1132,22 @@
                   <measure xml:id="q1l8a2qu" n="16" facs="#zone_68579f16bfc440f996">
                      <staff xml:id="z111mn4x" n="1">
                         <layer xml:id="b1pkl88l" n="1">
-                           <mSpace xml:id="dykq9bl" />
+                           <mRest xml:id="dykq9bl" />
                         </layer>
                      </staff>
                      <staff xml:id="a27icc0" n="2">
                         <layer xml:id="edd2mei" n="5">
-                           <mSpace xml:id="g45o7r9" />
+                           <mRest xml:id="g45o7r9" />
                         </layer>
                      </staff>
                      <staff xml:id="x1e4xfh8" n="3">
                         <layer xml:id="yqmlz80" n="1">
-                           <mSpace xml:id="ak2n2is" />
+                           <mRest xml:id="ak2n2is" />
                         </layer>
                      </staff>
                      <staff xml:id="s1xxeq1b" n="4">
                         <layer xml:id="tsgtpjl" n="1">
-                           <mSpace xml:id="v1rzejda" />
+                           <mRest xml:id="v1rzejda" />
                         </layer>
                      </staff>
                      <staff xml:id="m1l7tti" n="5">
@@ -1157,29 +1157,30 @@
                               <note xml:id="rriaulx" dots="1" dur.ppq="3" dur="8" oct="5" pname="e" stem.dir="down" />
                               <note xml:id="t196uvje" dur.ppq="1" dur="16" oct="5" pname="d" stem.dir="down" />
                            </beam>
-                           <space xml:id="u17pvjer" dur.ppq="8" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="n14dasnj" n="6">
                         <layer xml:id="v1vir7er" n="5">
-                           <chord xml:id="x10n9da0" dur.ppq="8" dur="2" stem.dir="down">
-                              <note xml:id="w6311dd" oct="3" pname="g" />
-                              <note xml:id="yn27cm9" oct="3" pname="b" accid.ges="f" />
-                           </chord>
-                           <space xml:id="a1xy6y9f" dur.ppq="8" dur="2" />
+                           <bTrem unitdur="8">
+                           	<chord xml:id="x10n9da0" dur.ppq="8" dur="2" stem.dir="down">
+                              	<note xml:id="w6311dd" oct="3" pname="g" />
+                              	<note xml:id="yn27cm9" oct="3" pname="b" accid.ges="f" />
+                           	</chord>
+                           </bTrem>
                         </layer>
                      </staff>
                      <staff xml:id="k1ml0a7p" n="7">
                         <layer xml:id="mx4k917" n="1">
-                           <mSpace xml:id="okm9ewp" />
+                           <mRest xml:id="okm9ewp" />
                         </layer>
                      </staff>
                      <staff xml:id="ljlffmn" n="8">
                         <layer xml:id="p1s9fmm9" n="5">
-                           <mSpace xml:id="r1rh60zw" />
+                           <mRest xml:id="r1rh60zw" />
                         </layer>
                      </staff>
                      <mordent xml:id="s3v180t" staff="5" startid="#rriaulx" form="upper" />
+                     <slur xml:id="sx20wrw2" endid="#rriaulx" staff="5" startid="#pb04t86"/>
                   </measure>
                   <measure xml:id="h9ndu1g" n="17" facs="#zone_f95f8298e2594de382">
                      <staff xml:id="q14scc82" n="1">
