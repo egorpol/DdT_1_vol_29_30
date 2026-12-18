@@ -18,7 +18,7 @@
                <name xml:id="n1bieo">Verovio</name>
                <p xml:id="p10g66ln">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:47:38">
+            <application xml:id="aj7izjh" startdate="2026-12-18T16:59:32" version="1.4.2" enddate="2026-12-18T17:53:40">
                <name xml:id="na6pmg51">mei-friend</name>
                <p xml:id="phcqor91">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1246,10 +1246,12 @@
                               <note xml:id="owiawsh" dur.ppq="1" dur="16" oct="5" pname="a" stem.dir="down" />
                               <note xml:id="p2a9wb6" dur.ppq="1" dur="16" oct="5" pname="f" stem.dir="down" />
                            </beam>
-                           <note xml:id="qcmh6la" dur.ppq="1" dur="16" oct="5" pname="d" stem.dir="down" />
-                           <note xml:id="r6h08wi" dur.ppq="4" dur="4" oct="5" pname="a" stem.dir="down" />
-                           <note xml:id="sceoqfy" dur.ppq="1" dur="16" oct="5" pname="d" stem.dir="down" />
-                           <space xml:id="tsbkzbv" dots="1" dur.ppq="6" dur="4" />
+                           <beam xml:id="bbyhx5p2">
+                              <note xml:id="qcmh6la" dur.ppq="1" dur="16" oct="5" pname="d" stem.dir="down"/>
+                              <note xml:id="sceoqfy" dur="16" dur.ppq="1" oct="5" pname="a" stem.dir="down"/>
+                              <note xml:id="n3w60ne1" dur="16" oct="5" pname="f" stem.dir="down"/>
+                              <note xml:id="nxsbcbj1" dur="16" oct="5" pname="d" stem.dir="down"/>
+                           </beam>
                         </layer>
                      </staff>
                      <staff xml:id="i1ak3ay2" n="2">
@@ -1266,45 +1268,46 @@
                               <note xml:id="f1qpa6h3" dur.ppq="1" dur="16" oct="5" pname="f" stem.dir="down" />
                               <note xml:id="g1hv55t5" dur.ppq="1" dur="16" oct="5" pname="d" stem.dir="down" />
                            </beam>
-                           <space xml:id="h1p0g6ye" dur.ppq="8" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="x1rvgnhu" n="3">
                         <layer xml:id="y2t35bb" n="1">
-                           <mSpace xml:id="a19vr08i" />
+                           <mRest xml:id="a19vr08i" />
                         </layer>
                      </staff>
                      <staff xml:id="s1oidd5i" n="4">
                         <layer xml:id="t5mzy7w" n="1">
-                           <mSpace xml:id="vcrhpox" />
+                           <mRest xml:id="vcrhpox" />
                         </layer>
                      </staff>
                      <staff xml:id="kbdvot4" n="5">
                         <layer xml:id="m1plcrkj" n="1">
-                           <note xml:id="nk463m0" dots="1" dur.ppq="6" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <beam xml:id="bpxyghn2">
+                              <note xml:id="nk463m0" dots="1" dur="8" dur.ppq="6" oct="4" pname="f" stem.dir="up"/>
+                              <note xml:id="njm4okw1" dur="16" oct="4" pname="f" stem.dir="up"/>
+                           </beam>
                            <note xml:id="p1e43wqk" dur.ppq="4" dur="4" oct="4" pname="d" stem.dir="up" />
-                           <space xml:id="qqebxfe" dots="1" dur.ppq="6" dur="4" />
                         </layer>
                      </staff>
                      <staff xml:id="laxzbft" n="6">
                         <layer xml:id="rfbznyi" n="5">
                            <note xml:id="s7epxg4" dur.ppq="4" dur="4" oct="3" pname="d" stem.dir="down" />
                            <rest xml:id="t5fdhw2" dur.ppq="4" dur="4" />
-                           <space xml:id="ua567v8" dur.ppq="8" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="s16g088i" n="7">
                         <layer xml:id="u17528cx" n="1">
-                           <mSpace xml:id="w6updhe" />
+                           <mRest xml:id="w6updhe" />
                         </layer>
                      </staff>
                      <staff xml:id="ti1ofrm" n="8">
                         <layer xml:id="x15f0s0z" n="5">
-                           <mSpace xml:id="z1c0j9bp" />
+                           <mRest xml:id="z1c0j9bp" />
                         </layer>
                      </staff>
                      <dynam xml:id="wzzdl7c" place="below" staff="2" tstamp="1.25" val="90" vgrp="793">f</dynam>
                      <mordent xml:id="o12oz5ms" staff="5" startid="#nk463m0" form="upper" />
+                     <dynam xml:id="dxl9igh" staff="1" startid="#n1a0yxot">f</dynam>
                   </measure>
                   <measure xml:id="ix91ymb" n="19" facs="#zone_10a162b995484e9190">
                      <staff xml:id="r220e58" n="1">
