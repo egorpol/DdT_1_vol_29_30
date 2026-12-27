@@ -18,7 +18,7 @@
                <name xml:id="n1ddaep2">Verovio</name>
                <p xml:id="p1jv6rzg">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="aguc27x2" startdate="2026-09-28T10:26:18" version="1.8.2" enddate="2026-12-27T13:24:24">
+            <application xml:id="aguc27x2" startdate="2026-09-28T10:26:18" version="1.8.2" enddate="2026-12-27T13:35:27">
                <name xml:id="nw4z5jt1">mei-friend</name>
                <p xml:id="pbjyftb1">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -1731,10 +1731,8 @@
                               <note xml:id="q7yxxpl" dur.ppq="2" dur="16" oct="4" pname="c" stem.dir="up" />
                               <note xml:id="r1ilysgu" dur.ppq="2" dur="16" oct="3" pname="b" stem.dir="up">
                                  <accid xml:id="s1l9m992" accid="n" />
-                                 <artic xml:id="tfbg68f" artic="stacc" />
                               </note>
                            </beam>
-                           <space xml:id="uo0kdcw" dur.ppq="16" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="kl751y1" n="2">
@@ -1746,7 +1744,6 @@
                                  <accid xml:id="b1o9364k" accid="n" />
                               </note>
                            </beam>
-                           <space xml:id="cmdlhru" dur.ppq="16" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="k9tumm8" n="3">
@@ -1758,7 +1755,6 @@
                                  <accid xml:id="w1tj51gi" accid="n" />
                               </note>
                            </beam>
-                           <space xml:id="x15g35vy" dur.ppq="16" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="l8u15l3" n="4">
@@ -1770,7 +1766,6 @@
                                  <accid xml:id="e9peapp" accid="n" />
                               </note>
                            </beam>
-                           <space xml:id="f15ifpa7" dur.ppq="16" dur="2" />
                         </layer>
                      </staff>
                      <staff xml:id="o1qmt0yl" n="5">
@@ -1781,33 +1776,49 @@
                      <staff xml:id="pyw4ws4" n="6">
                         <layer xml:id="a1bfjtlr" n="5">
                            <note xml:id="b1rgki83" dots="1" dur.ppq="12" dur="4" oct="3" pname="d" stem.dir="down" />
-                           <note xml:id="g245303" dur.ppq="2" dur="16" oct="3" pname="c" stem.dir="down" />
-                           <note xml:id="h8f1j00" dur.ppq="2" dur="16" oct="2" pname="b" stem.dir="up">
-                              <accid xml:id="i6ltmvv" accid="n" />
-                           </note>
+                           <beam xml:id="b797le4">
+                              <note xml:id="g245303" dur.ppq="2" dur="16" oct="3" pname="c" stem.dir="up"/>
+                              <note xml:id="h8f1j00" dur.ppq="2" dur="16" oct="2" pname="b" stem.dir="up">
+                                 <accid xml:id="i6ltmvv" accid="n"/>
+                              </note>
+                           </beam>
                         </layer>
                      </staff>
                      <staff xml:id="v1m7h8av" n="7">
                         <layer xml:id="dlxvy7r" n="6">
-                           <note xml:id="e1lnd1a" dur.ppq="8" dur="4" oct="4" pname="a" stem.dir="up">
-                              <accid xml:id="f18s0mp" accid="n" />
-                           </note>
-                           
+                           <chord xml:id="clhpfuv1" dur="4" stem.dir="up">
+                              <note xml:id="e1lnd1a" dur.ppq="8" oct="4" pname="f"/>
+                              <note xml:id="nawe4rb1" oct="3" pname="b">
+                                 <accid xml:id="ac9cmdd" accid="n"/>
+                              </note>
+                              <note xml:id="nxwn4qt2" oct="4" pname="b">
+                                 <accid xml:id="afvf7a61" accid="n"/>
+                              </note>
+                           </chord>
+                           <chord xml:id="cv3aueq2" dur="4" stem.dir="up">
+                              <note xml:id="nd2sp6b1" oct="4" pname="d"/>
+                              <note xml:id="nme9xv21" oct="4" pname="f"/>
+                              <note xml:id="n6pbvpj1" oct="4" pname="g"/>
+                           </chord>
                         </layer>
                      </staff>
                      <staff xml:id="w1ubzmoh" n="8">
                        <layer xml:id="fdhgfj" n="5">
                            <note xml:id="j56hr" dots="1" dur.ppq="12" dur="4" oct="3" pname="d" stem.dir="down" />
-                           <note xml:id="djfjr" dur.ppq="2" dur="16" oct="3" pname="c" stem.dir="down" />
-                           <note xml:id="dffj45" dur.ppq="2" dur="16" oct="2" pname="b" stem.dir="up">
-                              <accid xml:id="ftjjf657" accid="n" />
-                           </note>
+                          <beam xml:id="bzvd0cw1">
+                             <note xml:id="djfjr" dur.ppq="2" dur="16" oct="3" pname="c" stem.dir="up"/>
+                             <note xml:id="dffj45" dur.ppq="2" dur="16" oct="2" pname="b" stem.dir="up">
+                                <accid xml:id="ftjjf657" accid="n"/>
+                             </note>
+                          </beam>
                         </layer>
                      </staff>
                      <trill xml:id="o1h9xpj" staff="3" startid="#n2cg3o1" />
                      <trill xml:id="x1d68x3c" staff="4" startid="#ws72ahb" />
-                     <trill xml:id="sj0ociw" staff="5" startid="#ryzkui5" />
                      <trill xml:id="a12rf3ud" staff="6" startid="#z1r90z9w" />
+                     <trill xml:id="thav6vt2" staff="1" startid="#n2cg3o1"/>
+                     <trill xml:id="tj88udj2" staff="2" startid="#ws72ahb"/>
+                     <trill xml:id="tyb4su21" staff="8" startid="#j56hr"/>
                   </measure>
                   <measure xml:id="e1vom1a1" n="30" facs="#zone_f19234968b9440abb4">
                      <staff xml:id="nkolkw6" n="1">
